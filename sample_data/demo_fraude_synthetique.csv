@@ -1,0 +1,1001 @@
+transaction_id,client_id,date,heure,montant,devise,type_transaction,lieu,canal,moyen_paiement,categorie_commerce,device_utilise,score_risque_client,is_fraud
+T000001,C3539,09/07/2025,19:52:46,387.08,MAD,paiement en ligne,Marrakech,carte,Cash,santé,ATM,10,1
+T000002,C7741,10/09/2025,17:03:40,6846.0,MAD,paiement en ligne,Casablanca,guichet,MasterCard,mode,iOS,6,0
+T000003,C1282,30/08/2025,13:23:55,9507.44,MAD,retrait,Tanger,en ligne,Visa,voyage,iOS,1,0
+T000004,C4571,10/08/2025,21:27:57,8300.05,EUR,paiement en ligne,Rabat,en ligne,Amex,alimentaire,iOS,9,0
+T000005,C7407,09/08/2025,03:47:42,2808.12,EUR,paiement en ligne,Tanger,carte,Amex,électronique,iOS,10,0
+T000006,C8623,17/09/2025,22:07:22,580.58,MAD,paiement en ligne,rabat,carte,Cash,électronique,ATM,3,0
+T000007,C3011,08/07/2025,20:26:35,9406.5,MAD,paiement en ligne,Rabat,carte,Cash,voyage,Web,5,0
+T000008,C6206,03/09/2025,12:09:25,9373.77,EUR,paiement en ligne,Tanger,en ligne,MasterCard,électronique,Web,1,0
+T000009,C2517,19/07/2025,17:47:37,5347.53,EUR,retrait,Fès,carte,MasterCard,voyage,Android,9,0
+T000010,C1927,09/07/2025,12:37:48,6441.06,MAD,paiement en ligne,Marrakech,en ligne,MasterCard,alimentaire,iOS,8,0
+T000011,C3824,18/08/2025,06:29:22,4652.87,,retrait,,en ligne,Visa,mode,iOS,1,0
+T000012,C8080,28/09/2025,19:23:30,4226.67,EUR,paiement en ligne,Fès,guichet,Visa,électronique,iOS,8,0
+T000013,C6515,06/09/2025,05:09:02,1238.51,USD,virement,Casablanca,carte,MasterCard,alimentaire,Web,5,0
+T000014,C4914,09/09/2025,07:55:44,1012.69,USD,paiement en ligne,Casablanca,carte,MasterCard,alimentaire,Android,6,0
+T000015,C3262,05/09/2025,12:38:29,2365.68,USD,paiement en ligne,Rabat,application mobile,Amex,voyage,iOS,3,0
+T000016,C2133,11/09/2025,20:19:27,8374.58,EUR,paiement en ligne,Rabat,application mobile,Visa,voyage,Android,9,0
+T000017,C3166,17/08/2025,09:24:31,1501.03,EUR,paiement en ligne,Marrakech,guichet,Cash,santé,iOS,5,0
+T000018,C2221,12/07/2025,11:43:12,,MAD,paiement en ligne,Tanger,application mobile,Cash,voyage,iOS,9,0
+T000019,C2496,16/09/2025,00:43:35,5508.71,MAD,retrait,Casablanca,en ligne,MasterCard,électronique,ATM,2,0
+T000020,C6500,11/08/2025,02:27:44,2190.56,,paiement en ligne,Rabat,application mobile,,électronique,iOS,6,0
+T000021,C2061,16/08/2025,01:18:20,1673.91,MAD,paiement en ligne,Rabat,guichet,MasterCard,électronique,ATM,4,0
+T000022,C1378,04/08/2025,01:39:07,5655.0,EUR,paiement en ligne,Casablanca,application mobile,MasterCard,voyage,iOS,10,0
+T000023,C5338,17/07/2025,20:39:23,3712.53,,retrait,Tanger,application mobile,Visa,alimentaire,iOS,6,0
+T000024,C3292,24/09/2025,20:35:11,6280.28,MAD,virement,Rabat,carte,Visa,alimentaire,iOS,8,0
+T000025,C4637,10/09/2025,19:04:22,9126.44,MAD,retrait,Casablanca,application mobile,MasterCard,électronique,Web,1,0
+T000026,C2118,29/08/2025,01:28:37,1552.38,MAD,retrait,Rabat,en ligne,Visa,voyage,ATM,7,0
+T000027,C2679,07/08/2025,01:36:06,9138.66,MAD,retrait,Tanger,en ligne,Visa,santé,iOS,2,0
+T000028,C4528,14/09/2025,06:57:44,9029.78,MAD,retrait,Fès,carte,MasterCard,mode,iOS,4,0
+T000029,C6520,20/08/2025,13:31:13,8299.42,,paiement en ligne,Fès,carte,Visa,mode,Web,3,0
+T000030,C4314,10/08/2025,08:20:53,6331.29,MAD,retrait,Casablanca,en ligne,Visa,santé,iOS,1,0
+T000031,C5333,11/08/2025,11:33:43,6220.46,MAD,retrait,Fès,carte,Visa,alimentaire,Android,6,0
+T000032,C5175,21/07/2025,04:10:16,,MAD,paiement en ligne,Marrakech,en ligne,Amex,alimentaire,iOS,3,1
+T000033,C3150,09/07/2025,17:05:33,6920.43,MAD,retrait,,application mobile,Cash,électronique,ATM,6,0
+T000034,C3237,21/08/2025,07:40:06,214.0,MAD,paiement en ligne,Casablanca,en ligne,Cash,santé,Android,8,0
+T000035,C4405,20/09/2025,01:59:05,9583.02,EUR,paiement en ligne,Rabat,guichet,MasterCard,électronique,Web,2,0
+T000036,C1256,06/07/2025,17:50:57,5876.76,EUR,paiement en ligne,Casablanca,application mobile,Cash,voyage,iOS,8,0
+T000037,C6483,17/09/2025,21:35:48,7825.59,MAD,retrait,Rabat,carte,MasterCard,électronique,Android,3,0
+T000038,C5915,15/09/2025,00:02:09,3803.95,MAD,virement,Casablanca,carte,Visa,voyage,Web,4,0
+T000039,C3449,26/07/2025,10:59:16,173.35,MAD,paiement en ligne,Tanger,carte,Amex,voyage,iOS,6,0
+T000040,C3989,28/08/2025,19:26:11,5121.86,MAD,paiement en ligne,Rabat,application mobile,Amex,électronique,ATM,7,0
+T000041,C3629,16/07/2025,16:17:23,5096.54,USD,paiement en ligne,Tanger,guichet,Visa,électronique,Android,7,0
+T000042,C6210,08/09/2025,20:53:17,4398.04,MAD,paiement en ligne,Rabat,application mobile,MasterCard,alimentaire,ATM,2,1
+T000043,C7077,03/09/2025,09:44:19,3430.18,USD,virement,Fès,carte,Visa,électronique,iOS,6,0
+T000044,C1869,02/08/2025,08:44:31,2535.77,MAD,paiement en ligne,Fès,application mobile,Amex,alimentaire,Web,3,0
+T000045,C4306,07/07/2025,17:16:11,5299.07,MAD,paiement en ligne,Fès,carte,Amex,alimentaire,ATM,3,0
+T000046,C1110,28/09/2025,03:59:52,3784.02,MAD,paiement en ligne,Rabat,en ligne,,santé,Web,10,0
+T000047,C4617,11/08/2025,05:27:43,9700.82,MAD,virement,Rabat,carte,,alimentaire,Android,2,0
+T000048,C2986,21/09/2025,14:31:45,1770.63,USD,paiement en ligne,Tanger,application mobile,Visa,électronique,ATM,5,0
+T000049,C3686,01/09/2025,16:45:10,3230.67,MAD,retrait,Casablanca,en ligne,Visa,électronique,Web,5,0
+T000050,C4652,10/09/2025,02:39:42,2974.91,EUR,paiement en ligne,Fès,application mobile,Amex,voyage,ATM,3,0
+T000051,C3589,08/09/2025,12:10:50,5455.93,EUR,paiement en ligne,,en ligne,Visa,santé,ATM,8,0
+T000052,C4152,18/07/2025,08:18:10,5017.84,MAD,retrait,Marrakech,application mobile,MasterCard,électronique,ATM,5,0
+T000053,C7118,03/08/2025,12:21:45,6455.22,MAD,paiement en ligne,Marrakech,application mobile,Visa,santé,iOS,8,0
+T000054,C7482,12/08/2025,23:56:21,9502.52,MAD,retrait,Fès,en ligne,,électronique,Android,4,0
+T000055,C1046,15/08/2025,01:42:47,2887.95,MAD,paiement en ligne,Casablanca,carte,Amex,voyage,iOS,9,0
+T000056,C4022,05/07/2025,23:21:28,6943.08,EUR,retrait,Casablanca,en ligne,Visa,santé,Android,8,0
+T000057,C7775,20/08/2025,10:44:48,299.15,,retrait,Casablanca,carte,Visa,mode,iOS,4,0
+T000058,C5243,15/07/2025,18:44:08,2660.77,USD,retrait,Marrakech,application mobile,Cash,mode,Web,10,0
+T000059,C2642,07/09/2025,10:23:23,4664.01,EUR,paiement en ligne,Marrakech,en ligne,Visa,alimentaire,Android,9,0
+T000060,C5748,01/09/2025,07:24:16,358.4,MAD,retrait,Marrakech,en ligne,Visa,alimentaire,ATM,6,0
+T000061,C2159,23/09/2025,18:53:14,6195.81,EUR,virement,Tanger,guichet,Amex,alimentaire,iOS,1,0
+T000062,C1174,07/09/2025,16:33:18,6799.19,MAD,paiement en ligne,Fès,guichet,Amex,voyage,ATM,6,0
+T000063,C6059,03/08/2025,03:08:22,7479.98,USD,paiement en ligne,Rabat,en ligne,Amex,mode,Android,7,0
+T000064,C5121,28/09/2025,16:43:07,5189.92,MAD,virement,rabat,guichet,MasterCard,santé,ATM,4,0
+T000065,C7052,07/08/2025,18:35:42,6059.25,USD,paiement en ligne,Marrakech,guichet,Amex,santé,ATM,2,0
+T000066,C3758,30/07/2025,09:30:33,3990.85,EUR,retrait,Rabat,en ligne,Cash,santé,Web,6,0
+T000067,C7834,22/09/2025,22:43:49,460.47,,retrait,rabat,guichet,MasterCard,électronique,iOS,9,0
+T000068,C4370,04/08/2025,15:54:42,1044.52,MAD,paiement en ligne,Fès,en ligne,Visa,voyage,ATM,4,0
+T000069,C6904,08/07/2025,08:19:08,6567.21,EUR,retrait,Rabat,application mobile,Cash,électronique,Web,5,0
+T000070,C1802,13/08/2025,00:25:04,9955.78,MAD,retrait,Marrakech,application mobile,Amex,voyage,Web,1,0
+T000071,C1777,12/09/2025,16:11:25,207.24,EUR,paiement en ligne,,guichet,Cash,électronique,iOS,8,0
+T000072,C7262,18/07/2025,05:38:28,,MAD,virement,Tanger,application mobile,Visa,mode,Android,9,0
+T000073,C7671,12/08/2025,18:24:14,7522.54,MAD,paiement en ligne,Rabat,guichet,Amex,voyage,iOS,8,0
+T000074,C8539,12/07/2025,12:20:46,8276.41,MAD,paiement en ligne,Fès,application mobile,Visa,voyage,iOS,5,0
+T000075,C3596,02/09/2025,11:41:34,5474.79,,virement,Fès,en ligne,,alimentaire,Web,1,0
+T000076,C1178,13/08/2025,03:24:44,6218.16,MAD,paiement en ligne,Tanger,guichet,,mode,Android,5,0
+T000077,C8839,31/07/2025,17:27:06,6982.41,EUR,virement,Rabat,carte,Visa,santé,ATM,10,1
+T000078,C5810,21/07/2025,03:26:48,8596.71,MAD,paiement en ligne,Fès,en ligne,Cash,alimentaire,ATM,1,0
+T000079,C2976,21/08/2025,10:15:12,1266.78,EUR,paiement en ligne,Tanger,application mobile,MasterCard,santé,ATM,3,0
+T000080,C7110,31/08/2025,20:07:26,9265.51,MAD,paiement en ligne,Casablanca,guichet,Cash,alimentaire,Web,9,0
+T000081,C8231,25/09/2025,22:49:26,308.87,EUR,retrait,Casablanca,guichet,Amex,voyage,Web,6,0
+T000082,C3278,10/08/2025,23:05:49,8370.19,EUR,retrait,Marrakech,guichet,MasterCard,mode,Android,2,0
+T000083,C7157,15/07/2025,22:19:16,813.57,MAD,virement,Tanger,application mobile,Visa,voyage,iOS,1,0
+T000084,C7300,15/09/2025,13:40:14,1986.55,EUR,virement,Rabat,en ligne,Visa,voyage,Web,5,1
+T000085,C5013,27/08/2025,04:07:20,,USD,retrait,Casablanca,application mobile,Visa,électronique,ATM,6,0
+T000086,C6058,03/09/2025,20:39:21,,EUR,retrait,Rabat,application mobile,MasterCard,voyage,iOS,9,0
+T000087,C3156,09/07/2025,19:43:10,3376.87,MAD,paiement en ligne,Rabat,application mobile,Cash,électronique,Web,9,0
+T000088,C8433,29/07/2025,23:39:10,1701.63,MAD,virement,Rabat,application mobile,Cash,santé,Android,5,0
+T000089,C8864,09/09/2025,15:18:13,4538.35,EUR,retrait,Casablanca,application mobile,Cash,voyage,Web,5,0
+T000090,C8848,15/09/2025,03:01:28,4053.59,MAD,virement,Rabat,carte,Amex,alimentaire,iOS,10,0
+T000091,C6897,10/08/2025,12:53:20,7688.23,EUR,paiement en ligne,Rabat,guichet,Visa,alimentaire,Android,8,0
+T000092,C1338,13/09/2025,10:19:23,8936.65,MAD,paiement en ligne,Fès,guichet,MasterCard,alimentaire,Web,3,1
+T000093,C3931,16/09/2025,20:48:43,6543.04,EUR,retrait,Casablanca,application mobile,MasterCard,voyage,Web,7,0
+T000094,C4559,05/08/2025,09:11:14,1287.88,MAD,paiement en ligne,Marrakech,guichet,Visa,santé,iOS,8,0
+T000095,C8678,21/09/2025,07:09:54,2989.14,MAD,paiement en ligne,Tanger,carte,Visa,santé,Web,3,0
+T000096,C5375,27/07/2025,01:46:45,9137.52,USD,virement,Tanger,en ligne,Cash,santé,ATM,10,0
+T000097,C5289,23/07/2025,20:56:10,932.91,EUR,paiement en ligne,Tanger,guichet,Visa,électronique,Web,3,0
+T000098,C2173,01/09/2025,18:51:18,4098.22,USD,paiement en ligne,Tanger,guichet,Cash,électronique,ATM,6,0
+T000099,C7349,28/08/2025,00:45:11,9427.92,,paiement en ligne,Casablanca,guichet,MasterCard,électronique,iOS,5,0
+T000100,C3690,13/07/2025,10:14:16,9509.12,MAD,paiement en ligne,Rabat,carte,Amex,santé,ATM,7,0
+T000101,C1734,15/09/2025,11:54:21,4141.47,MAD,retrait,Marrakech,carte,Amex,alimentaire,Web,10,0
+T000102,C8901,19/07/2025,11:40:07,6690.6,MAD,virement,Fès,guichet,MasterCard,alimentaire,Android,4,0
+T000103,C2520,13/09/2025,22:10:00,4594.62,MAD,virement,Marrakech,en ligne,Amex,santé,iOS,4,0
+T000104,C1129,01/07/2025,03:07:26,7546.93,MAD,retrait,Casablanca,carte,Visa,santé,iOS,8,0
+T000105,C1622,12/09/2025,07:52:42,364.23,USD,retrait,Fès,en ligne,Visa,électronique,iOS,10,0
+T000106,C4620,11/09/2025,04:16:18,1484.36,MAD,paiement en ligne,Fès,application mobile,MasterCard,santé,Web,10,0
+T000107,C1823,10/09/2025,05:45:51,6161.28,MAD,virement,Tanger,application mobile,MasterCard,alimentaire,iOS,8,0
+T000108,C7741,31/08/2025,21:08:22,2363.9,MAD,paiement en ligne,Casablanca,en ligne,Visa,électronique,ATM,8,0
+T000109,C5099,13/08/2025,22:16:54,6677.22,MAD,paiement en ligne,Fès,guichet,MasterCard,voyage,iOS,8,0
+T000110,C3591,03/09/2025,01:17:14,3544.67,,virement,Tanger,en ligne,Visa,voyage,iOS,10,0
+T000111,C1025,26/07/2025,15:16:32,8872.12,EUR,virement,Fès,guichet,Visa,voyage,Android,1,0
+T000112,C4838,10/09/2025,05:40:45,8201.63,MAD,paiement en ligne,Marrakech,en ligne,Amex,santé,Android,6,0
+T000113,C2210,21/08/2025,04:54:03,4953.74,EUR,retrait,rabat,application mobile,Amex,santé,ATM,1,0
+T000114,C8824,12/08/2025,07:54:55,7740.31,USD,paiement en ligne,Fès,en ligne,MasterCard,alimentaire,Web,6,0
+T000115,C3328,16/08/2025,04:44:21,2747.82,EUR,paiement en ligne,Rabat,carte,Cash,alimentaire,iOS,4,0
+T000116,C4799,22/08/2025,11:12:29,4967.88,EUR,paiement en ligne,Fès,carte,Visa,voyage,Web,4,0
+T000117,C1148,04/07/2025,23:57:37,2014.95,MAD,paiement en ligne,Fès,en ligne,Cash,alimentaire,iOS,9,0
+T000118,C2047,13/07/2025,14:32:38,8615.82,MAD,retrait,Tanger,application mobile,MasterCard,électronique,Android,8,0
+T000119,C2659,23/07/2025,17:32:01,8239.52,MAD,paiement en ligne,Fès,en ligne,Cash,santé,Web,6,0
+T000120,C1413,11/07/2025,11:42:52,9026.39,,paiement en ligne,Casablanca,application mobile,Visa,électronique,Android,9,0
+T000121,C6807,10/08/2025,00:46:37,8780.9,EUR,paiement en ligne,Fès,carte,Visa,électronique,Android,1,0
+T000122,C8563,31/08/2025,02:57:59,9597.98,MAD,virement,Marrakech,carte,Amex,voyage,Android,7,0
+T000123,C8882,30/08/2025,06:34:28,2321.95,MAD,retrait,Fès,application mobile,Amex,alimentaire,ATM,2,0
+T000124,C3126,13/08/2025,05:36:36,9321.65,EUR,virement,Fès,guichet,Amex,voyage,Web,3,0
+T000125,C7309,17/09/2025,20:44:26,5733.57,EUR,paiement en ligne,rabat,guichet,Visa,voyage,ATM,2,0
+T000126,C5032,22/08/2025,20:15:53,4253.83,MAD,retrait,Casablanca,en ligne,Visa,santé,ATM,6,1
+T000127,C1366,08/07/2025,20:18:49,5625.72,USD,virement,Fès,application mobile,Cash,voyage,ATM,7,0
+T000128,C1725,09/09/2025,15:37:54,3458.89,EUR,paiement en ligne,Casablanca,guichet,MasterCard,voyage,Web,8,0
+T000129,C5382,22/08/2025,13:03:30,2921.1,EUR,paiement en ligne,Marrakech,application mobile,Cash,santé,ATM,5,0
+T000130,C4389,28/08/2025,15:19:47,2451.08,MAD,paiement en ligne,Marrakech,guichet,Amex,santé,Web,10,0
+T000131,C1067,22/08/2025,09:43:21,,MAD,paiement en ligne,Tanger,application mobile,MasterCard,voyage,Android,4,0
+T000132,C8440,20/08/2025,16:58:27,4990.82,USD,paiement en ligne,Fès,application mobile,Cash,alimentaire,Android,2,0
+T000133,C6842,09/07/2025,19:31:45,8883.23,MAD,paiement en ligne,Tanger,guichet,Cash,alimentaire,Android,1,1
+T000134,C5019,21/08/2025,18:23:04,6320.01,MAD,paiement en ligne,Tanger,guichet,Cash,mode,ATM,2,0
+T000135,C8895,12/09/2025,14:26:42,5233.71,MAD,retrait,Marrakech,application mobile,MasterCard,électronique,iOS,5,0
+T000136,C8769,28/07/2025,01:41:00,4314.5,MAD,paiement en ligne,Casablanca,en ligne,Cash,alimentaire,iOS,5,0
+T000137,C8791,25/08/2025,17:32:34,,,paiement en ligne,Tanger,en ligne,Cash,santé,ATM,9,0
+T000138,C3070,03/07/2025,08:01:28,2132.31,MAD,retrait,Casablanca,guichet,Cash,électronique,Android,2,0
+T000139,C8047,01/08/2025,17:32:28,8238.21,EUR,paiement en ligne,,carte,MasterCard,voyage,Web,3,0
+T000140,C5036,10/08/2025,12:24:29,2023.91,MAD,paiement en ligne,,en ligne,MasterCard,mode,Android,10,1
+T000141,C6808,29/09/2025,21:42:29,7180.4,,paiement en ligne,Casablanca,guichet,Amex,voyage,ATM,1,0
+T000142,C7876,20/07/2025,08:52:24,7611.85,MAD,paiement en ligne,Casablanca,application mobile,Cash,mode,iOS,5,0
+T000143,C2306,26/07/2025,22:57:27,5769.95,EUR,paiement en ligne,Marrakech,en ligne,Visa,mode,ATM,2,0
+T000144,C4586,07/08/2025,20:36:34,8636.12,MAD,paiement en ligne,Casablanca,en ligne,Cash,santé,Android,6,0
+T000145,C2031,30/09/2025,07:21:45,2945.95,MAD,paiement en ligne,Tanger,guichet,MasterCard,mode,iOS,10,0
+T000146,C3235,17/09/2025,11:26:33,8822.09,EUR,virement,Rabat,en ligne,Cash,santé,ATM,3,0
+T000147,C4308,04/07/2025,12:10:38,7307.63,MAD,virement,Fès,en ligne,Amex,santé,ATM,4,0
+T000148,C7843,22/07/2025,18:56:50,7997.56,MAD,paiement en ligne,Marrakech,en ligne,Cash,électronique,Web,5,0
+T000149,C7901,14/09/2025,16:50:59,6662.57,MAD,paiement en ligne,Fès ,en ligne,Amex,santé,ATM,8,0
+T000150,C4119,06/07/2025,20:51:06,8471.11,EUR,paiement en ligne,,application mobile,Amex,mode,ATM,10,0
+T000151,C3633,17/09/2025,08:19:42,9931.33,MAD,virement,Casablanca,en ligne,Visa,santé,Android,1,0
+T000152,C5245,26/07/2025,12:19:13,4230.62,MAD,virement,Casablanca,carte,Cash,électronique,Android,5,0
+T000153,C8294,23/09/2025,10:51:11,8148.46,MAD,paiement en ligne,Casablanca,carte,Visa,alimentaire,iOS,8,0
+T000154,C8812,28/07/2025,21:32:47,7458.57,MAD,paiement en ligne,Marrakech,carte,Amex,santé,Android,1,0
+T000155,C2814,09/08/2025,07:42:04,4556.06,MAD,paiement en ligne,Rabat,carte,MasterCard,électronique,iOS,9,0
+T000156,C2491,30/08/2025,14:29:50,,MAD,virement,Tanger,guichet,MasterCard,alimentaire,ATM,3,0
+T000157,C6654,12/07/2025,02:26:46,3974.54,MAD,virement,Fès,application mobile,,santé,iOS,6,0
+T000158,C3411,21/08/2025,20:37:59,5676.39,,paiement en ligne,Marrakech,en ligne,MasterCard,voyage,ATM,10,0
+T000159,C2598,16/08/2025,09:48:40,1104.13,USD,retrait,Tanger,en ligne,Visa,santé,Android,7,0
+T000160,C1248,11/09/2025,08:20:52,2296.46,MAD,paiement en ligne,Tanger,application mobile,MasterCard,alimentaire,Web,10,0
+T000161,C4225,30/09/2025,13:48:07,8414.93,MAD,retrait,Rabat,en ligne,Amex,mode,ATM,7,0
+T000162,C4134,31/08/2025,11:14:53,3995.7,USD,virement,Tanger,en ligne,MasterCard,alimentaire,Web,3,0
+T000163,C5504,07/08/2025,20:24:09,3971.14,USD,paiement en ligne,Rabat,en ligne,MasterCard,santé,iOS,7,0
+T000164,C2601,07/08/2025,12:54:18,2497.51,EUR,paiement en ligne,Fès,en ligne,Cash,alimentaire,Android,7,0
+T000165,C6714,08/08/2025,12:57:07,4941.52,MAD,retrait,Rabat,en ligne,Cash,santé,iOS,4,0
+T000166,C6440,13/09/2025,02:55:24,8067.88,,paiement en ligne,Fès,carte,Cash,mode,ATM,1,0
+T000167,C4698,30/07/2025,00:18:44,8956.88,MAD,virement,,carte,Visa,alimentaire,Android,7,0
+T000168,C2450,16/07/2025,09:50:16,747.64,MAD,paiement en ligne,Tanger,en ligne,Visa,santé,Android,6,0
+T000169,C5055,31/07/2025,23:56:49,5769.47,MAD,virement,Tanger,application mobile,Amex,alimentaire,Web,8,0
+T000170,C6398,03/07/2025,22:58:36,4699.37,MAD,paiement en ligne,Tanger,en ligne,Amex,mode,iOS,2,0
+T000171,C3981,10/07/2025,15:01:37,6162.1,MAD,paiement en ligne,Rabat,carte,Cash,mode,Android,6,0
+T000172,C3107,09/07/2025,15:44:56,4500.39,EUR,paiement en ligne,Marrakech,application mobile,Amex,mode,Web,9,0
+T000173,C5052,09/09/2025,09:59:25,,MAD,paiement en ligne,,carte,Cash,voyage,ATM,9,0
+T000174,C3841,05/09/2025,04:45:20,4745.21,MAD,paiement en ligne,Rabat,guichet,Visa,mode,ATM,10,0
+T000175,C4204,03/09/2025,00:13:59,5840.89,EUR,retrait,Casablanca,en ligne,Visa,santé,iOS,3,0
+T000176,C3790,12/08/2025,08:45:33,5034.78,USD,paiement en ligne,,en ligne,MasterCard,santé,Android,2,0
+T000177,C3427,04/09/2025,07:06:36,4747.84,MAD,paiement en ligne,Rabat,application mobile,MasterCard,voyage,iOS,6,0
+T000178,C6734,15/07/2025,04:28:17,8187.46,MAD,paiement en ligne,Rabat,guichet,MasterCard,voyage,iOS,5,0
+T000179,C4681,21/09/2025,06:37:12,7469.2,MAD,paiement en ligne,Marrakech,en ligne,Amex,alimentaire,Web,3,0
+T000180,C4732,16/08/2025,00:27:10,,MAD,virement,Tanger,carte,Cash,santé,Web,2,0
+T000181,C6224,25/09/2025,14:41:13,8015.74,EUR,virement,Rabat,carte,Cash,santé,ATM,2,0
+T000182,C3890,15/07/2025,22:14:11,8543.82,MAD,paiement en ligne,Rabat,en ligne,Amex,électronique,Web,4,0
+T000183,C1808,15/08/2025,16:36:44,1577.25,MAD,retrait,Tanger,en ligne,Cash,mode,iOS,8,0
+T000184,C7820,03/09/2025,10:38:03,5847.69,MAD,retrait,Tanger,en ligne,Cash,électronique,Android,1,0
+T000185,C1445,15/08/2025,10:38:37,2888.85,MAD,virement,Fès,en ligne,Amex,électronique,Android,2,0
+T000186,C5575,11/08/2025,07:17:56,7404.76,MAD,paiement en ligne,Rabat,carte,Amex,alimentaire,Android,3,0
+T000187,C3126,16/07/2025,03:18:45,2425.91,MAD,paiement en ligne,,en ligne,Amex,électronique,ATM,9,0
+T000188,C2710,05/08/2025,14:15:24,6730.47,USD,paiement en ligne,Casablanca,carte,MasterCard,mode,Android,10,0
+T000189,C1335,22/07/2025,13:27:03,2588.49,EUR,virement,Marrakech,en ligne,MasterCard,alimentaire,ATM,5,1
+T000190,C8200,28/07/2025,00:35:50,5135.88,MAD,retrait,Rabat,application mobile,MasterCard,mode,iOS,1,0
+T000191,C4433,01/09/2025,09:21:00,9489.03,MAD,paiement en ligne,Fès,carte,,voyage,Android,1,0
+T000192,C3741,27/08/2025,06:24:40,3844.01,EUR,paiement en ligne,Tanger,guichet,Amex,santé,Android,9,0
+T000193,C6929,25/08/2025,04:17:40,8763.6,MAD,retrait,Tanger,guichet,MasterCard,mode,iOS,5,1
+T000194,C1311,03/08/2025,16:13:11,9870.1,MAD,virement,Marrakech,en ligne,Visa,électronique,Web,1,1
+T000195,C5516,27/09/2025,12:39:44,8754.77,EUR,paiement en ligne,Casablanca,en ligne,MasterCard,santé,iOS,9,0
+T000196,C4956,09/07/2025,15:48:10,1700.37,MAD,retrait,,carte,Amex,santé,iOS,6,0
+T000197,C5427,01/08/2025,17:17:13,8205.6,MAD,paiement en ligne,Casablanca,en ligne,Amex,voyage,iOS,4,0
+T000198,C1991,11/07/2025,23:51:48,369.89,MAD,paiement en ligne,Rabat,carte,Visa,santé,Web,5,0
+T000199,C8620,01/08/2025,19:34:58,,MAD,retrait,Rabat,guichet,Visa,mode,Web,3,0
+T000200,C2907,27/09/2025,14:10:15,8713.8,MAD,retrait,Rabat,en ligne,Amex,voyage,iOS,10,0
+T000201,C6427,03/08/2025,21:21:55,6903.08,USD,virement,Marrakech,carte,Cash,alimentaire,ATM,8,0
+T000202,C6976,22/09/2025,11:00:54,5350.77,MAD,paiement en ligne,Rabat,carte,Visa,santé,Android,2,0
+T000203,C3751,15/08/2025,23:02:46,3909.25,MAD,paiement en ligne,Rabat,carte,MasterCard,alimentaire,ATM,8,0
+T000204,C2046,03/09/2025,18:20:08,8132.35,EUR,paiement en ligne,Casablanca,en ligne,Visa,santé,Android,2,0
+T000205,C3373,12/08/2025,15:27:17,7110.11,MAD,paiement en ligne,Fès,carte,MasterCard,alimentaire,ATM,5,0
+T000206,C7455,25/07/2025,21:47:40,4710.63,MAD,paiement en ligne,Marrakech,application mobile,Amex,électronique,iOS,8,0
+T000207,C8251,09/09/2025,12:08:59,8930.22,MAD,paiement en ligne,Rabat,guichet,Amex,alimentaire,Web,1,0
+T000208,C8495,28/09/2025,17:50:48,,,paiement en ligne,Marrakech,application mobile,Visa,voyage,iOS,8,1
+T000209,C2810,25/07/2025,06:14:25,1745.4,MAD,paiement en ligne,Rabat,carte,MasterCard,mode,Web,3,1
+T000210,C5852,10/09/2025,23:08:14,6445.9,EUR,paiement en ligne,Rabat,guichet,Cash,santé,Android,7,0
+T000211,C2208,25/07/2025,14:41:57,9721.34,EUR,retrait,Rabat,application mobile,Visa,santé,ATM,5,0
+T000212,C6682,04/09/2025,18:46:16,2510.2,EUR,paiement en ligne,Rabat,application mobile,Visa,voyage,Android,1,0
+T000213,C4326,11/09/2025,11:36:20,2534.22,USD,retrait,Casablanca,en ligne,Cash,alimentaire,iOS,8,0
+T000214,C6708,11/08/2025,20:06:57,1438.01,EUR,virement,Casablanca,application mobile,MasterCard,mode,Android,3,0
+T000215,C6481,06/09/2025,01:06:33,8612.61,EUR,retrait,Rabat,en ligne,Visa,alimentaire,ATM,10,1
+T000216,C8942,26/07/2025,02:23:15,2302.66,EUR,paiement en ligne,Fès ,en ligne,Visa,électronique,ATM,9,1
+T000217,C4909,08/07/2025,12:27:00,5056.63,EUR,paiement en ligne,Rabat,en ligne,Cash,voyage,Web,2,0
+T000218,C3732,09/07/2025,17:59:25,9909.18,EUR,retrait,Fès ,guichet,Visa,santé,Web,7,0
+T000219,C5214,11/08/2025,19:17:59,170.8,USD,paiement en ligne,Fès,application mobile,Amex,électronique,Android,4,0
+T000220,C2302,22/09/2025,10:11:25,5587.04,MAD,paiement en ligne,Tanger,carte,Visa,voyage,Android,7,1
+T000221,C1894,12/07/2025,15:56:41,5147.28,EUR,paiement en ligne,Tanger,carte,Amex,alimentaire,Web,6,0
+T000222,C5153,11/08/2025,13:09:15,8084.1,MAD,retrait,Casablanca,en ligne,Cash,alimentaire,Android,3,0
+T000223,C7603,03/09/2025,23:01:46,3585.05,EUR,paiement en ligne,,carte,Amex,électronique,ATM,7,0
+T000224,C5265,19/07/2025,15:25:46,4132.9,MAD,retrait,Tanger,guichet,Amex,électronique,iOS,3,0
+T000225,C7255,05/09/2025,10:24:36,1720.98,EUR,paiement en ligne,Tanger,guichet,Amex,mode,ATM,10,0
+T000226,C2423,29/07/2025,23:37:46,7421.11,EUR,paiement en ligne,Fès,guichet,,mode,iOS,10,0
+T000227,C4595,13/09/2025,02:52:34,7857.85,USD,virement,Marrakech,en ligne,Visa,voyage,Web,2,0
+T000228,C5904,23/08/2025,23:55:22,1409.8,MAD,paiement en ligne,Tanger,application mobile,Visa,électronique,Web,8,0
+T000229,C3781,20/08/2025,03:17:44,3964.9,EUR,retrait,Rabat,carte,Visa,mode,Web,10,0
+T000230,C1112,17/07/2025,06:58:50,8934.4,,paiement en ligne,,guichet,MasterCard,alimentaire,Web,2,0
+T000231,C1587,12/08/2025,19:37:50,76.94,USD,paiement en ligne,Marrakech,en ligne,Cash,électronique,Android,8,0
+T000232,C8421,17/09/2025,17:04:12,,USD,virement,,application mobile,Visa,alimentaire,Android,10,0
+T000233,C5841,02/07/2025,23:56:40,5572.67,MAD,paiement en ligne,Casablanca,guichet,Amex,électronique,Web,3,0
+T000234,C3116,08/09/2025,17:08:00,3374.23,MAD,paiement en ligne,Rabat,guichet,Amex,santé,Web,6,0
+T000235,C3070,15/08/2025,15:35:34,2756.85,MAD,virement,Casablanca,carte,Visa,électronique,iOS,8,0
+T000236,C1316,05/09/2025,08:47:34,4627.37,USD,retrait,Marrakech,en ligne,MasterCard,mode,iOS,4,0
+T000237,C8558,31/08/2025,00:14:21,1856.15,MAD,retrait,Marrakech,carte,MasterCard,alimentaire,ATM,3,0
+T000238,C1865,09/08/2025,02:16:59,5319.77,EUR,paiement en ligne,Tanger,application mobile,Visa,santé,iOS,4,0
+T000239,C7075,29/07/2025,07:28:52,7081.62,EUR,paiement en ligne,Marrakech,guichet,Visa,santé,Android,4,0
+T000240,C2921,27/08/2025,00:53:02,5774.18,MAD,retrait,Casablanca,en ligne,Amex,mode,Android,8,0
+T000241,C3685,13/07/2025,12:13:12,976.44,MAD,paiement en ligne,Tanger,en ligne,Cash,mode,iOS,4,1
+T000242,C3191,23/08/2025,18:39:12,8451.87,MAD,paiement en ligne,Rabat,en ligne,MasterCard,santé,Web,4,0
+T000243,C7596,09/07/2025,23:27:53,1791.03,,retrait,Fès,carte,Amex,mode,Web,10,0
+T000244,C1262,29/08/2025,11:06:31,7659.88,MAD,paiement en ligne,Fès,guichet,Amex,voyage,iOS,6,0
+T000245,C3818,27/08/2025,21:42:43,,MAD,paiement en ligne,Rabat,en ligne,Visa,santé,Web,10,0
+T000246,C3234,08/07/2025,23:49:48,7838.48,EUR,paiement en ligne,Tanger,carte,Visa,alimentaire,ATM,8,0
+T000247,C3183,08/09/2025,20:34:46,2102.42,MAD,paiement en ligne,Casablanca,en ligne,Visa,électronique,iOS,9,0
+T000248,C2543,08/08/2025,11:10:05,1907.29,USD,retrait,Tanger,guichet,Amex,alimentaire,ATM,2,0
+T000249,C8299,11/09/2025,07:09:08,4995.41,MAD,virement,Marrakech,application mobile,Cash,santé,Android,10,0
+T000250,C4028,04/07/2025,23:25:23,377.71,MAD,paiement en ligne,Casablanca,en ligne,Visa,santé,Web,10,0
+T000251,C4345,17/07/2025,05:30:20,2291.71,MAD,paiement en ligne,Marrakech,en ligne,Visa,alimentaire,Web,1,0
+T000252,C4081,15/08/2025,09:33:44,7253.92,MAD,retrait,Tanger,guichet,MasterCard,alimentaire,ATM,4,0
+T000253,C8841,18/07/2025,01:14:09,8381.97,MAD,paiement en ligne,Fès,carte,MasterCard,alimentaire,ATM,5,0
+T000254,C3712,31/07/2025,19:30:22,853.81,EUR,paiement en ligne,Tanger,en ligne,Cash,santé,Android,5,0
+T000255,C3733,30/08/2025,15:17:14,8826.67,MAD,virement,Tanger,application mobile,Cash,alimentaire,iOS,8,0
+T000256,C3623,14/07/2025,02:41:11,7985.3,MAD,retrait,Tanger,en ligne,Cash,électronique,Android,7,0
+T000257,C3615,01/09/2025,05:47:10,8703.36,MAD,paiement en ligne,Casablanca,application mobile,Amex,alimentaire,Android,3,0
+T000258,C1717,10/07/2025,13:39:11,6999.36,MAD,virement,Casablanca,carte,Visa,alimentaire,ATM,7,0
+T000259,C5834,17/07/2025,12:00:33,6757.82,USD,paiement en ligne,Tanger,en ligne,,électronique,Web,10,0
+T000260,C1201,24/08/2025,19:59:24,5274.68,MAD,virement,Fès,en ligne,Cash,santé,Android,5,0
+T000261,C2807,12/09/2025,06:01:26,6545.23,USD,paiement en ligne,Fès,en ligne,Cash,alimentaire,Web,10,0
+T000262,C2616,16/07/2025,22:59:28,9195.14,,paiement en ligne,Rabat,guichet,Cash,électronique,iOS,7,0
+T000263,C3331,28/07/2025,10:01:44,1050.19,MAD,virement,Tanger,guichet,Cash,électronique,iOS,10,0
+T000264,C7053,24/09/2025,19:30:51,3191.86,MAD,paiement en ligne,Casablanca,carte,,mode,iOS,10,0
+T000265,C5795,30/09/2025,05:06:31,770.93,MAD,paiement en ligne,Marrakech,guichet,Cash,alimentaire,Android,1,0
+T000266,C8926,23/08/2025,00:05:38,9450.81,EUR,paiement en ligne,Rabat,carte,MasterCard,voyage,Android,9,0
+T000267,C3809,11/08/2025,01:41:44,4480.39,MAD,retrait,Casablanca,guichet,Cash,alimentaire,iOS,2,0
+T000268,C8428,01/08/2025,08:43:41,6769.68,MAD,retrait,Casablanca,guichet,Cash,électronique,iOS,9,0
+T000269,C1359,26/08/2025,22:07:08,8419.14,EUR,paiement en ligne,Marrakech,guichet,Visa,voyage,Web,9,0
+T000270,C5033,24/08/2025,01:58:58,9910.45,EUR,retrait,Casablanca,guichet,MasterCard,santé,ATM,3,0
+T000271,C7390,28/07/2025,08:19:09,1659.74,USD,retrait,Rabat,application mobile,Amex,électronique,iOS,1,0
+T000272,C5254,03/07/2025,02:19:24,8005.15,USD,paiement en ligne,Tanger,en ligne,Amex,mode,ATM,5,0
+T000273,C8466,14/07/2025,22:17:39,8879.86,EUR,paiement en ligne,Rabat,guichet,Amex,électronique,iOS,4,0
+T000274,C3516,27/09/2025,16:27:24,536.31,EUR,paiement en ligne,Fès,application mobile,Visa,voyage,Web,6,0
+T000275,C1266,08/08/2025,18:10:14,7553.2,,paiement en ligne,Casablanca,carte,MasterCard,électronique,Android,1,0
+T000276,C7191,14/08/2025,17:25:55,3579.52,MAD,paiement en ligne,Tanger,en ligne,Cash,santé,Android,1,0
+T000277,C1544,12/08/2025,15:12:04,6503.54,EUR,paiement en ligne,Rabat,application mobile,Amex,santé,iOS,5,0
+T000278,C7118,11/09/2025,18:03:14,5164.78,MAD,paiement en ligne,Casablanca,en ligne,,mode,iOS,8,0
+T000279,C6867,06/07/2025,00:22:59,2634.44,EUR,paiement en ligne,Fès ,en ligne,Visa,alimentaire,Web,4,0
+T000280,C7754,08/07/2025,20:40:43,1395.45,USD,retrait,Rabat,guichet,Amex,voyage,Web,4,0
+T000281,C4831,26/07/2025,17:45:05,1213.62,MAD,paiement en ligne,Casablanca,carte,Cash,mode,ATM,2,0
+T000282,C8164,14/08/2025,17:21:45,1078.06,EUR,virement,Fès,en ligne,Visa,électronique,ATM,3,0
+T000283,C2358,31/08/2025,09:19:58,6396.01,USD,virement,,application mobile,Cash,santé,iOS,3,0
+T000284,C4474,15/08/2025,19:47:05,3546.54,MAD,retrait,Tanger,en ligne,MasterCard,mode,Android,3,0
+T000285,C1974,10/08/2025,09:40:24,2205.5,MAD,virement,Tanger,application mobile,Cash,santé,ATM,4,0
+T000286,C7135,25/09/2025,01:49:28,6934.26,USD,virement,Tanger,en ligne,Visa,mode,Web,3,0
+T000287,C6714,15/07/2025,21:54:07,6884.15,USD,paiement en ligne,Casablanca,guichet,Cash,électronique,iOS,7,0
+T000288,C7451,22/08/2025,05:49:12,5414.72,MAD,retrait,Fès,carte,Amex,voyage,iOS,4,0
+T000289,C7114,19/08/2025,02:56:10,9352.83,MAD,paiement en ligne,Fès,guichet,,mode,iOS,8,0
+T000290,C3467,13/08/2025,14:24:11,3884.87,EUR,retrait,Tanger,carte,Cash,alimentaire,iOS,7,0
+T000291,C1544,13/09/2025,05:23:24,8366.84,MAD,paiement en ligne,Marrakech,carte,Visa,électronique,ATM,7,0
+T000292,C8433,25/07/2025,20:19:27,797.64,MAD,paiement en ligne,Fès,carte,Visa,mode,Web,6,0
+T000293,C4942,26/09/2025,10:14:14,7411.32,MAD,paiement en ligne,Tanger,guichet,Visa,voyage,Web,10,0
+T000294,C1754,31/07/2025,00:44:17,9885.05,MAD,virement,Rabat,application mobile,Visa,santé,ATM,3,0
+T000295,C8416,20/08/2025,22:42:11,8473.65,MAD,paiement en ligne,Marrakech,carte,Amex,santé,Web,10,0
+T000296,C8954,17/08/2025,12:48:47,5817.66,EUR,paiement en ligne,Casablanca,guichet,Visa,mode,Web,3,0
+T000297,C4563,17/09/2025,06:10:12,6286.32,EUR,paiement en ligne,Marrakech,carte,MasterCard,santé,Android,2,0
+T000298,C7160,10/08/2025,16:29:54,3565.23,EUR,paiement en ligne,Rabat,application mobile,MasterCard,mode,Web,9,0
+T000299,C1290,27/07/2025,12:13:32,6810.88,MAD,virement,Fès,application mobile,Visa,santé,Android,9,0
+T000300,C1746,02/07/2025,00:53:48,7715.43,MAD,retrait,Casablanca,carte,Amex,mode,iOS,1,0
+T000301,C3212,03/08/2025,18:16:38,9982.37,MAD,paiement en ligne,Marrakech,application mobile,Cash,santé,iOS,6,0
+T000302,C6249,15/09/2025,09:08:15,,MAD,paiement en ligne,Marrakech,application mobile,Cash,électronique,Android,6,0
+T000303,C2067,01/07/2025,16:34:36,659.98,MAD,paiement en ligne,Casablanca,guichet,Cash,voyage,Android,3,0
+T000304,C1273,21/09/2025,21:52:16,5978.79,MAD,paiement en ligne,Rabat,carte,MasterCard,mode,ATM,6,0
+T000305,C6350,19/08/2025,14:54:07,1234.29,MAD,virement,Tanger,en ligne,Cash,voyage,Web,7,0
+T000306,C7161,13/07/2025,16:05:15,2485.41,MAD,retrait,rabat,guichet,Cash,alimentaire,iOS,6,0
+T000307,C6913,28/07/2025,06:19:16,3321.36,EUR,paiement en ligne,Casablanca,application mobile,Cash,alimentaire,Android,6,1
+T000308,C7393,20/08/2025,05:09:08,7323.75,EUR,retrait,Fès,guichet,Cash,électronique,ATM,9,0
+T000309,C7422,30/07/2025,09:18:01,1878.89,USD,paiement en ligne,Fès,application mobile,Amex,alimentaire,Web,3,0
+T000310,C5819,10/07/2025,20:32:56,1699.24,EUR,retrait,Fès ,guichet,Cash,alimentaire,ATM,7,0
+T000311,C5155,31/08/2025,12:16:30,497.39,MAD,paiement en ligne,Marrakech,en ligne,MasterCard,voyage,ATM,4,0
+T000312,C7854,31/08/2025,08:04:24,8738.74,MAD,retrait,Fès,en ligne,Amex,mode,Android,10,0
+T000313,C3784,11/07/2025,18:30:55,,MAD,paiement en ligne,Tanger,carte,Visa,santé,ATM,3,0
+T000314,C1783,26/07/2025,20:03:13,447.47,MAD,virement,Marrakech,guichet,Cash,alimentaire,Android,9,0
+T000315,C7015,23/07/2025,21:13:24,331.51,MAD,paiement en ligne,Tanger,carte,MasterCard,alimentaire,Android,7,0
+T000316,C3207,30/08/2025,07:00:50,5608.81,MAD,paiement en ligne,Tanger,en ligne,MasterCard,alimentaire,Android,3,0
+T000317,C8830,06/09/2025,17:05:37,2861.22,MAD,paiement en ligne,Casablanca,guichet,Cash,électronique,ATM,8,0
+T000318,C4313,05/09/2025,14:26:23,5987.43,,paiement en ligne,Casablanca,en ligne,MasterCard,voyage,ATM,3,0
+T000319,C7814,25/09/2025,10:51:15,4374.31,EUR,retrait,Fès ,guichet,Amex,voyage,Web,3,0
+T000320,C1339,09/09/2025,09:46:02,9236.96,EUR,retrait,Tanger,application mobile,Amex,voyage,iOS,4,0
+T000321,C6273,30/07/2025,02:05:05,2913.7,EUR,retrait,Tanger,en ligne,Amex,alimentaire,Android,7,0
+T000322,C4585,10/07/2025,06:02:09,6807.5,EUR,paiement en ligne,Rabat,carte,Amex,électronique,Web,4,0
+T000323,C4700,26/08/2025,13:20:47,587.84,MAD,retrait,Rabat,en ligne,Cash,santé,ATM,6,0
+T000324,C3121,23/09/2025,21:39:38,9560.81,MAD,retrait,Casablanca,carte,MasterCard,électronique,Android,6,0
+T000325,C8769,28/09/2025,20:44:26,9808.54,EUR,paiement en ligne,Fès,application mobile,Amex,voyage,Android,2,0
+T000326,C4141,22/07/2025,04:49:46,7403.79,MAD,paiement en ligne,Rabat,guichet,Visa,électronique,iOS,3,0
+T000327,C7803,22/07/2025,16:20:09,4678.86,MAD,paiement en ligne,Casablanca,en ligne,MasterCard,électronique,iOS,4,0
+T000328,C4400,04/07/2025,02:10:12,2238.93,MAD,paiement en ligne,Casablanca,carte,MasterCard,mode,Android,3,0
+T000329,C1386,13/07/2025,16:01:23,8134.54,USD,retrait,Casablanca,guichet,MasterCard,voyage,Web,10,0
+T000330,C8035,21/08/2025,08:08:55,7376.72,EUR,virement,Fès,application mobile,Amex,alimentaire,ATM,4,0
+T000331,C2480,20/08/2025,10:03:36,2258.44,MAD,retrait,Marrakech,application mobile,Cash,voyage,iOS,5,0
+T000332,C3162,04/08/2025,17:51:51,4539.59,EUR,paiement en ligne,Tanger,carte,Cash,électronique,Web,7,0
+T000333,C7888,29/07/2025,10:16:14,4654.85,MAD,retrait,Marrakech,carte,MasterCard,santé,Android,8,0
+T000334,C8149,15/09/2025,19:49:50,8272.78,MAD,retrait,Fès,carte,MasterCard,mode,Android,7,0
+T000335,C8334,12/08/2025,12:33:04,6854.25,MAD,paiement en ligne,Rabat,carte,MasterCard,mode,Web,6,0
+T000336,C4407,13/09/2025,23:32:13,6449.52,MAD,virement,Marrakech,guichet,Amex,voyage,Web,10,0
+T000337,C7055,27/09/2025,15:27:31,6515.78,EUR,paiement en ligne,Fès,application mobile,Visa,électronique,Web,9,0
+T000338,C3622,30/07/2025,07:49:03,2741.18,MAD,paiement en ligne,Tanger,guichet,Visa,électronique,iOS,3,0
+T000339,C6923,19/07/2025,18:02:51,3748.53,EUR,paiement en ligne,Tanger,en ligne,MasterCard,électronique,iOS,2,0
+T000340,C5020,26/09/2025,09:05:52,504.34,MAD,paiement en ligne,Marrakech,carte,MasterCard,voyage,iOS,4,0
+T000341,C1415,28/08/2025,12:25:32,7880.06,EUR,virement,Marrakech,carte,Visa,voyage,iOS,9,0
+T000342,C4341,27/07/2025,03:23:18,4358.33,EUR,paiement en ligne,Tanger,application mobile,Amex,électronique,Android,10,0
+T000343,C4741,27/08/2025,02:32:05,4410.47,EUR,paiement en ligne,Fès ,guichet,Visa,santé,Web,8,0
+T000344,C3058,17/08/2025,13:44:37,2491.29,EUR,paiement en ligne,Marrakech,guichet,Amex,électronique,ATM,7,0
+T000345,C3995,22/09/2025,04:35:32,2133.8,USD,paiement en ligne,Tanger,carte,Cash,voyage,Android,3,0
+T000346,C5021,24/07/2025,23:15:45,5898.83,MAD,paiement en ligne,Fès,guichet,Cash,mode,Android,6,0
+T000347,C1397,30/09/2025,20:19:36,2363.9,EUR,paiement en ligne,Tanger,application mobile,Amex,voyage,iOS,2,0
+T000348,C2214,25/09/2025,16:45:07,688.88,EUR,retrait,Rabat,guichet,Amex,mode,Web,6,0
+T000349,C7134,17/07/2025,17:12:07,7686.7,MAD,paiement en ligne,Fès,application mobile,Cash,alimentaire,Web,2,0
+T000350,C3815,16/07/2025,14:30:46,3795.87,MAD,retrait,Rabat,guichet,Cash,santé,Web,1,0
+T000351,C5867,19/08/2025,01:32:09,3833.34,,paiement en ligne,Tanger,en ligne,Visa,voyage,ATM,10,0
+T000352,C5526,05/07/2025,09:45:56,4341.62,MAD,retrait,Marrakech,application mobile,,voyage,iOS,9,0
+T000353,C5409,28/07/2025,11:42:06,8159.7,MAD,virement,Rabat,carte,Amex,santé,Web,7,0
+T000354,C4307,10/08/2025,21:27:43,3242.33,MAD,paiement en ligne,Casablanca,carte,Amex,voyage,Web,7,0
+T000355,C4866,28/09/2025,05:18:58,7592.46,EUR,paiement en ligne,Marrakech,carte,MasterCard,alimentaire,iOS,3,0
+T000356,C7591,30/09/2025,11:22:26,,MAD,virement,Rabat,guichet,MasterCard,alimentaire,Android,6,0
+T000357,C8720,14/07/2025,08:24:03,6625.64,EUR,paiement en ligne,,application mobile,Cash,alimentaire,ATM,8,0
+T000358,C3053,21/09/2025,03:13:52,4345.23,MAD,retrait,Tanger,guichet,Visa,alimentaire,Android,6,0
+T000359,C6355,09/07/2025,02:37:11,7490.51,EUR,paiement en ligne,Fès,application mobile,Visa,électronique,iOS,3,0
+T000360,C8758,07/09/2025,08:12:31,4606.08,MAD,paiement en ligne,Fès,guichet,Amex,santé,Android,4,0
+T000361,C1060,16/09/2025,01:38:59,4173.55,MAD,paiement en ligne,Marrakech,en ligne,Cash,électronique,Web,9,0
+T000362,C7277,20/09/2025,01:45:44,5276.57,MAD,virement,Marrakech,en ligne,Cash,santé,Android,3,0
+T000363,C4974,21/07/2025,08:57:02,3211.34,EUR,paiement en ligne,Rabat,application mobile,Visa,alimentaire,iOS,10,0
+T000364,C8740,21/09/2025,04:07:49,1087.29,MAD,retrait,Fès,carte,MasterCard,électronique,iOS,8,0
+T000365,C5626,11/07/2025,13:45:09,4177.78,USD,retrait,Marrakech,guichet,Amex,santé,iOS,9,0
+T000366,C7705,17/08/2025,00:05:44,1282.38,MAD,paiement en ligne,Casablanca,application mobile,Cash,mode,Web,6,0
+T000367,C2328,13/08/2025,07:20:37,4133.89,MAD,paiement en ligne,Tanger,carte,Visa,santé,iOS,3,0
+T000368,C2136,30/07/2025,10:10:17,5591.49,MAD,paiement en ligne,Rabat,carte,MasterCard,santé,Android,1,0
+T000369,C8412,03/07/2025,23:09:25,9310.58,EUR,paiement en ligne,Marrakech,carte,Cash,santé,Android,6,0
+T000370,C5211,10/09/2025,15:10:07,410.41,MAD,retrait,Rabat,en ligne,Visa,voyage,ATM,4,0
+T000371,C5466,31/07/2025,21:02:59,6233.51,MAD,paiement en ligne,Marrakech,en ligne,Amex,voyage,iOS,2,0
+T000372,C2359,30/08/2025,08:49:14,4604.47,MAD,paiement en ligne,Casablanca,carte,Amex,électronique,Android,10,0
+T000373,C2813,07/08/2025,10:03:18,251.6,MAD,retrait,Tanger,en ligne,Visa,alimentaire,iOS,10,1
+T000374,C7545,04/08/2025,10:23:30,2533.0,MAD,retrait,Casablanca,carte,MasterCard,santé,Web,4,0
+T000375,C3426,20/09/2025,21:41:40,1228.93,USD,paiement en ligne,Tanger,en ligne,,mode,Web,7,1
+T000376,C5673,09/07/2025,23:59:30,2207.1,MAD,retrait,Casablanca,guichet,MasterCard,santé,iOS,5,0
+T000377,C3532,06/09/2025,23:51:30,2781.97,MAD,paiement en ligne,,carte,Amex,santé,iOS,5,0
+T000378,C3107,07/09/2025,18:08:34,4043.0,USD,retrait,Tanger,carte,Cash,voyage,Web,7,0
+T000379,C2328,04/08/2025,12:59:51,5313.94,MAD,paiement en ligne,Casablanca,application mobile,Amex,électronique,Web,5,0
+T000380,C8436,25/07/2025,12:39:23,59.85,MAD,paiement en ligne,Marrakech,carte,Amex,mode,Web,9,0
+T000381,C8520,01/07/2025,23:10:49,1660.6,EUR,paiement en ligne,Fès,en ligne,Cash,santé,ATM,2,0
+T000382,C1921,25/09/2025,06:26:47,980.99,USD,retrait,Rabat,application mobile,Amex,électronique,ATM,7,0
+T000383,C3826,26/09/2025,08:55:57,5519.25,EUR,retrait,Casablanca,en ligne,MasterCard,électronique,ATM,10,0
+T000384,C5510,23/07/2025,21:23:54,3324.29,MAD,paiement en ligne,Casablanca,en ligne,Visa,santé,Web,9,1
+T000385,C4066,03/07/2025,09:11:47,5506.56,USD,virement,Fès,application mobile,Visa,mode,iOS,1,0
+T000386,C6768,12/07/2025,05:52:14,2257.14,MAD,virement,Rabat,en ligne,,électronique,Web,2,0
+T000387,C3081,07/07/2025,13:57:46,291.08,USD,paiement en ligne,Rabat,carte,MasterCard,voyage,Android,7,1
+T000388,C1470,15/09/2025,07:58:44,9416.6,EUR,retrait,Marrakech,guichet,MasterCard,électronique,ATM,10,0
+T000389,C3695,21/09/2025,21:57:17,1127.67,USD,paiement en ligne,Casablanca,application mobile,Amex,santé,Web,9,0
+T000390,C5782,15/07/2025,21:52:40,1312.24,MAD,virement,,en ligne,Amex,mode,ATM,10,1
+T000391,C2445,07/09/2025,07:27:15,1508.14,MAD,paiement en ligne,Casablanca,en ligne,Visa,santé,Web,2,0
+T000392,C7527,17/07/2025,12:11:31,9813.7,EUR,paiement en ligne,Fès,guichet,Amex,alimentaire,iOS,6,0
+T000393,C1097,03/08/2025,23:37:47,6195.72,MAD,paiement en ligne,Casablanca,guichet,Cash,mode,Web,8,0
+T000394,C1540,25/08/2025,17:13:11,6122.39,MAD,paiement en ligne,Casablanca,application mobile,Amex,voyage,Web,7,0
+T000395,C5070,05/09/2025,05:28:20,9867.65,USD,retrait,Rabat,carte,Amex,électronique,iOS,8,0
+T000396,C5097,19/09/2025,14:39:47,929.97,EUR,paiement en ligne,Marrakech,en ligne,Visa,alimentaire,Android,3,0
+T000397,C3359,05/07/2025,14:56:27,9746.28,,paiement en ligne,Tanger,application mobile,Amex,santé,ATM,5,0
+T000398,C3068,19/07/2025,15:17:57,2079.93,MAD,paiement en ligne,Marrakech,guichet,Cash,mode,ATM,5,0
+T000399,C1558,26/07/2025,00:15:00,6249.56,MAD,virement,Rabat,application mobile,Cash,mode,ATM,10,0
+T000400,C6303,29/07/2025,07:44:43,,MAD,retrait,Casablanca,application mobile,,mode,iOS,3,0
+T000401,C4032,30/09/2025,20:00:48,3870.32,MAD,paiement en ligne,Fès,en ligne,MasterCard,voyage,Android,4,0
+T000402,C1949,10/09/2025,05:33:55,9315.87,EUR,paiement en ligne,Marrakech,carte,Visa,santé,ATM,1,0
+T000403,C4198,30/07/2025,07:44:09,1534.82,EUR,paiement en ligne,Casablanca,guichet,Amex,santé,ATM,2,0
+T000404,C8496,28/09/2025,07:33:59,9970.84,MAD,virement,Casablanca,guichet,Cash,santé,iOS,10,0
+T000405,C3089,15/08/2025,04:23:23,3822.29,MAD,retrait,Marrakech,guichet,Amex,alimentaire,Android,9,0
+T000406,C8157,16/08/2025,03:49:21,6505.31,EUR,retrait,Casablanca,carte,MasterCard,voyage,iOS,3,0
+T000407,C3069,09/08/2025,08:22:21,9680.67,EUR,virement,Marrakech,guichet,Visa,électronique,Android,8,0
+T000408,C2487,14/07/2025,20:42:38,623.13,USD,paiement en ligne,Tanger,en ligne,Visa,alimentaire,iOS,6,0
+T000409,C3085,24/09/2025,00:27:39,9232.5,MAD,retrait,Tanger,guichet,Amex,alimentaire,ATM,10,0
+T000410,C3586,02/07/2025,06:01:28,5699.72,EUR,paiement en ligne,Rabat,en ligne,Amex,mode,Web,4,0
+T000411,C1964,17/07/2025,01:31:04,7058.75,MAD,paiement en ligne,Casablanca,application mobile,MasterCard,alimentaire,Android,10,0
+T000412,C5701,22/07/2025,13:02:59,1534.38,MAD,paiement en ligne,Rabat,carte,,électronique,iOS,4,0
+T000413,C3667,26/07/2025,06:55:13,5357.2,EUR,paiement en ligne,Marrakech,guichet,Amex,mode,ATM,8,0
+T000414,C6744,13/07/2025,19:36:05,6751.46,MAD,virement,Marrakech,guichet,Visa,électronique,ATM,4,0
+T000415,C4927,02/07/2025,14:22:35,4589.66,MAD,paiement en ligne,Rabat,en ligne,Amex,voyage,iOS,7,0
+T000416,C4541,01/09/2025,18:29:24,1592.1,MAD,virement,Marrakech,guichet,Cash,voyage,Web,4,0
+T000417,C4767,28/09/2025,15:37:36,2478.98,,retrait,Tanger,application mobile,Cash,alimentaire,iOS,9,0
+T000418,C2250,12/07/2025,10:15:52,8551.21,MAD,retrait,,en ligne,Cash,voyage,Web,7,0
+T000419,C6703,28/07/2025,20:17:05,392.99,EUR,virement,Tanger,en ligne,Amex,santé,Web,3,0
+T000420,C1833,16/08/2025,11:25:17,7103.18,MAD,paiement en ligne,Tanger,application mobile,Visa,mode,iOS,10,0
+T000421,C6772,24/09/2025,22:15:30,9993.93,MAD,paiement en ligne,Fès ,carte,Visa,électronique,ATM,8,0
+T000422,C8998,02/09/2025,23:45:47,124.46,EUR,paiement en ligne,Tanger,en ligne,Visa,électronique,Web,5,0
+T000423,C7111,09/09/2025,14:06:36,1652.4,MAD,paiement en ligne,Marrakech,guichet,,alimentaire,Web,2,1
+T000424,C4642,23/08/2025,16:49:22,,USD,virement,Rabat,carte,MasterCard,mode,Android,10,0
+T000425,C3515,08/08/2025,06:20:36,,MAD,paiement en ligne,Fès,guichet,MasterCard,alimentaire,iOS,8,0
+T000426,C7980,19/07/2025,19:33:58,5918.41,MAD,paiement en ligne,Marrakech,guichet,Amex,mode,Web,7,0
+T000427,C3057,18/09/2025,16:09:28,6855.8,MAD,paiement en ligne,,carte,Visa,alimentaire,Web,9,0
+T000428,C4859,12/09/2025,21:23:53,5902.06,EUR,paiement en ligne,Tanger,carte,Cash,mode,ATM,7,0
+T000429,C7166,03/07/2025,06:45:46,3683.59,MAD,retrait,Tanger,application mobile,Visa,électronique,ATM,3,0
+T000430,C8378,04/09/2025,18:16:18,6987.96,USD,paiement en ligne,Casablanca,en ligne,Cash,alimentaire,Web,3,0
+T000431,C8367,08/07/2025,11:07:14,5963.23,MAD,retrait,,guichet,Amex,alimentaire,Android,1,0
+T000432,C1702,06/09/2025,04:31:46,2115.99,MAD,retrait,Casablanca,en ligne,MasterCard,voyage,ATM,1,0
+T000433,C8186,14/09/2025,04:09:12,5653.2,MAD,retrait,Rabat,carte,Cash,alimentaire,ATM,8,0
+T000434,C1912,13/07/2025,13:18:20,8824.98,MAD,paiement en ligne,Marrakech,carte,Cash,mode,iOS,9,0
+T000435,C5675,09/08/2025,07:27:14,6684.99,MAD,retrait,Fès,guichet,Amex,alimentaire,ATM,2,0
+T000436,C8437,12/07/2025,02:33:36,4744.33,MAD,paiement en ligne,Marrakech,carte,MasterCard,mode,Android,6,0
+T000437,C6238,22/08/2025,10:38:17,3249.76,MAD,paiement en ligne,Casablanca,guichet,,alimentaire,Android,2,0
+T000438,C8579,24/09/2025,15:40:39,904.57,EUR,retrait,Casablanca,en ligne,Cash,santé,Android,5,1
+T000439,C3754,08/07/2025,07:50:56,,MAD,retrait,Marrakech,carte,Amex,voyage,Web,8,0
+T000440,C3517,06/08/2025,22:03:49,161.31,,paiement en ligne,Casablanca,guichet,Amex,voyage,Web,9,0
+T000441,C3609,28/09/2025,18:21:56,9866.93,MAD,virement,Tanger,guichet,MasterCard,santé,Web,10,0
+T000442,C3841,28/07/2025,12:00:01,2263.7,MAD,paiement en ligne,Tanger,guichet,Amex,santé,ATM,4,0
+T000443,C6462,13/07/2025,22:00:27,8158.02,MAD,retrait,Fès,application mobile,Visa,électronique,iOS,10,0
+T000444,C4619,14/08/2025,10:12:13,1728.02,EUR,virement,Casablanca,en ligne,,voyage,Android,8,0
+T000445,C6899,16/08/2025,03:35:55,2871.83,,retrait,Fès,guichet,Amex,voyage,Web,4,0
+T000446,C4329,30/08/2025,00:53:42,4211.86,USD,virement,Casablanca,carte,Amex,électronique,ATM,4,0
+T000447,C3461,29/07/2025,22:46:19,,MAD,retrait,Tanger,en ligne,Visa,mode,iOS,2,0
+T000448,C2520,26/09/2025,23:38:33,7993.59,MAD,retrait,Marrakech,en ligne,Visa,voyage,Web,10,0
+T000449,C5408,17/08/2025,17:46:36,9579.05,USD,retrait,Marrakech,carte,Amex,électronique,Android,3,0
+T000450,C8187,27/07/2025,02:10:29,8759.18,MAD,retrait,Marrakech,carte,Amex,mode,Android,3,0
+T000451,C7871,27/09/2025,07:50:28,1578.1,MAD,paiement en ligne,Tanger,carte,Visa,mode,Android,5,0
+T000452,C3026,24/09/2025,00:53:03,7778.05,USD,retrait,Marrakech,en ligne,Amex,voyage,Web,2,0
+T000453,C4821,15/08/2025,01:05:27,1522.07,USD,paiement en ligne,Tanger,application mobile,Amex,mode,Android,9,0
+T000454,C6642,03/07/2025,05:28:20,9138.14,EUR,virement,Tanger,guichet,Visa,voyage,ATM,7,0
+T000455,C5899,24/08/2025,13:49:49,5202.89,MAD,paiement en ligne,Marrakech,en ligne,Amex,santé,Web,2,0
+T000456,C1537,21/08/2025,01:28:51,3396.99,MAD,paiement en ligne,Fès,guichet,Amex,santé,Web,2,0
+T000457,C5728,14/07/2025,23:50:45,,USD,virement,Rabat,en ligne,Visa,alimentaire,Android,1,0
+T000458,C1310,28/08/2025,10:56:01,167.5,USD,paiement en ligne,Marrakech,guichet,MasterCard,voyage,iOS,10,0
+T000459,C1931,16/09/2025,06:28:50,2517.07,MAD,paiement en ligne,Fès,guichet,Visa,mode,Web,5,1
+T000460,C6229,10/07/2025,12:03:23,9144.5,MAD,retrait,Fès,guichet,Cash,alimentaire,ATM,7,0
+T000461,C1820,05/09/2025,18:20:24,7982.76,MAD,paiement en ligne,Casablanca,guichet,Cash,alimentaire,Android,2,0
+T000462,C3712,13/07/2025,07:12:56,9699.45,MAD,paiement en ligne,Fès,application mobile,MasterCard,santé,iOS,3,0
+T000463,C5707,07/09/2025,01:28:52,1052.58,EUR,paiement en ligne,Rabat,application mobile,Cash,voyage,Android,6,0
+T000464,C6243,08/08/2025,01:35:03,5942.18,MAD,paiement en ligne,Marrakech,guichet,Cash,santé,Web,3,0
+T000465,C4565,01/07/2025,20:27:21,2608.65,MAD,paiement en ligne,Casablanca,application mobile,MasterCard,mode,ATM,7,0
+T000466,C1752,27/09/2025,02:11:44,5452.27,MAD,paiement en ligne,Tanger,application mobile,MasterCard,voyage,Web,10,0
+T000467,C7392,16/07/2025,15:18:32,3238.53,MAD,paiement en ligne,Tanger,application mobile,Visa,mode,iOS,4,0
+T000468,C8598,24/08/2025,09:40:15,2870.48,MAD,paiement en ligne,Marrakech,en ligne,MasterCard,santé,ATM,7,0
+T000469,C8109,17/07/2025,18:01:31,5759.76,MAD,paiement en ligne,Tanger,guichet,Amex,mode,ATM,10,0
+T000470,C6988,24/09/2025,01:12:51,1874.02,,retrait,Casablanca,guichet,Visa,mode,Android,9,0
+T000471,C4217,06/09/2025,21:53:13,4717.88,USD,retrait,Rabat,en ligne,Cash,électronique,iOS,1,0
+T000472,C8010,13/09/2025,16:05:44,6525.58,MAD,paiement en ligne,Marrakech,en ligne,MasterCard,mode,Web,2,0
+T000473,C4905,09/08/2025,10:24:44,1325.41,MAD,paiement en ligne,Marrakech,carte,Visa,alimentaire,iOS,10,0
+T000474,C2091,12/08/2025,04:12:53,9309.41,MAD,virement,Tanger,guichet,Visa,santé,iOS,10,0
+T000475,C7804,28/08/2025,23:06:17,5081.96,MAD,retrait,Marrakech,application mobile,MasterCard,électronique,ATM,4,0
+T000476,C3561,11/09/2025,07:25:12,8204.3,MAD,paiement en ligne,Tanger,carte,Cash,mode,Web,6,0
+T000477,C8509,16/09/2025,11:31:32,6556.36,MAD,paiement en ligne,Casablanca,en ligne,Visa,alimentaire,Web,6,1
+T000478,C3946,02/07/2025,09:10:31,7114.51,MAD,paiement en ligne,Marrakech,application mobile,MasterCard,électronique,ATM,7,0
+T000479,C7955,31/08/2025,05:04:24,7175.5,MAD,virement,Casablanca,guichet,Amex,santé,ATM,8,0
+T000480,C5297,11/07/2025,09:08:46,8757.24,EUR,virement,Fès,carte,Amex,alimentaire,Web,4,0
+T000481,C4739,27/07/2025,03:39:47,6155.37,MAD,virement,Fès,application mobile,Amex,alimentaire,iOS,9,0
+T000482,C3374,15/09/2025,00:51:14,2818.26,MAD,paiement en ligne,Tanger,carte,Cash,électronique,iOS,1,0
+T000483,C7685,24/07/2025,06:10:47,1040.12,MAD,paiement en ligne,Casablanca,en ligne,Visa,voyage,Android,1,0
+T000484,C1485,12/09/2025,02:19:13,6082.19,MAD,paiement en ligne,Tanger,en ligne,Amex,santé,Web,10,0
+T000485,C4750,12/08/2025,09:20:24,710.21,MAD,paiement en ligne,Marrakech,guichet,,électronique,iOS,2,0
+T000486,C3951,22/07/2025,20:21:01,2450.87,MAD,paiement en ligne,Tanger,en ligne,Visa,mode,Android,10,0
+T000487,C5347,31/07/2025,03:14:20,654.04,MAD,retrait,Fès,en ligne,MasterCard,mode,iOS,3,0
+T000488,C3036,18/08/2025,00:03:57,5511.43,MAD,paiement en ligne,Marrakech,application mobile,Visa,alimentaire,Android,4,0
+T000489,C6316,09/09/2025,02:31:26,1645.36,USD,virement,Fès,en ligne,MasterCard,voyage,ATM,1,1
+T000490,C4087,25/08/2025,12:21:42,6123.55,USD,paiement en ligne,,en ligne,Visa,électronique,Android,10,0
+T000491,C2505,24/09/2025,06:20:06,7919.11,USD,paiement en ligne,Rabat,carte,Amex,mode,iOS,4,0
+T000492,C2575,18/09/2025,11:15:38,8227.71,MAD,virement,Casablanca,en ligne,Visa,alimentaire,iOS,2,0
+T000493,C6572,08/09/2025,00:55:22,3129.96,MAD,retrait,Casablanca,guichet,Amex,voyage,ATM,5,0
+T000494,C3095,25/08/2025,07:36:44,5512.1,MAD,paiement en ligne,Casablanca,application mobile,Cash,alimentaire,iOS,2,0
+T000495,C3458,27/07/2025,09:25:55,5651.96,MAD,retrait,rabat,carte,Visa,voyage,Android,8,0
+T000496,C6015,07/08/2025,10:12:31,4755.23,MAD,paiement en ligne,Marrakech,application mobile,Cash,voyage,iOS,1,0
+T000497,C3638,11/07/2025,13:48:06,6568.38,MAD,paiement en ligne,Rabat,guichet,MasterCard,alimentaire,ATM,5,0
+T000498,C4105,04/08/2025,18:53:28,2140.37,MAD,paiement en ligne,Marrakech,carte,Amex,mode,Web,4,0
+T000499,C2955,24/09/2025,11:01:07,9793.47,MAD,paiement en ligne,Casablanca,en ligne,Visa,alimentaire,iOS,1,0
+T000500,C3763,09/08/2025,20:55:26,1025.89,MAD,retrait,Marrakech,guichet,Cash,mode,Android,1,0
+T000501,C6542,11/07/2025,12:41:03,8300.75,EUR,paiement en ligne,Fès,en ligne,Visa,mode,Web,6,0
+T000502,C5271,29/08/2025,06:05:38,5961.26,MAD,retrait,Casablanca,application mobile,,électronique,Android,4,0
+T000503,C8980,27/09/2025,05:45:18,2486.3,EUR,retrait,Tanger,en ligne,Amex,électronique,Android,2,0
+T000504,C7174,18/09/2025,07:06:12,7469.47,MAD,paiement en ligne,Fès,en ligne,Amex,électronique,Web,2,1
+T000505,C1134,26/07/2025,14:03:01,890.58,MAD,paiement en ligne,,guichet,Visa,santé,ATM,9,1
+T000506,C4030,11/08/2025,05:06:53,7755.46,,paiement en ligne,Tanger,guichet,MasterCard,alimentaire,Android,8,0
+T000507,C3318,18/08/2025,21:27:50,5920.35,MAD,retrait,Fès,guichet,Cash,santé,iOS,7,0
+T000508,C5700,23/07/2025,11:37:48,1151.97,MAD,retrait,Tanger,guichet,MasterCard,mode,Android,9,0
+T000509,C3125,25/07/2025,20:24:03,841.08,MAD,retrait,Casablanca,guichet,Amex,mode,Android,1,0
+T000510,C8729,22/07/2025,16:07:20,,EUR,paiement en ligne,Casablanca,application mobile,Amex,électronique,Web,7,1
+T000511,C3395,30/09/2025,08:11:58,2964.71,MAD,paiement en ligne,Fès,carte,MasterCard,mode,ATM,8,0
+T000512,C5175,07/09/2025,05:51:34,8898.55,MAD,retrait,,application mobile,Visa,voyage,Android,3,0
+T000513,C1983,16/09/2025,17:57:07,7632.63,USD,paiement en ligne,Fès,application mobile,Amex,santé,iOS,6,0
+T000514,C8278,14/09/2025,07:45:08,6996.99,MAD,retrait,Casablanca,carte,MasterCard,électronique,ATM,8,0
+T000515,C8294,27/09/2025,05:06:15,2822.13,MAD,paiement en ligne,,application mobile,Amex,santé,iOS,7,0
+T000516,C7349,10/07/2025,22:49:58,7104.0,MAD,paiement en ligne,Rabat,en ligne,MasterCard,alimentaire,ATM,3,0
+T000517,C3813,20/09/2025,11:41:10,,MAD,paiement en ligne,Rabat,application mobile,Amex,alimentaire,Web,7,0
+T000518,C1469,07/07/2025,01:31:54,961.02,MAD,paiement en ligne,Fès,guichet,Amex,mode,Web,8,0
+T000519,C6687,13/08/2025,11:08:40,3295.32,MAD,retrait,Casablanca,carte,MasterCard,santé,Web,1,0
+T000520,C4432,24/08/2025,11:59:55,2384.99,EUR,paiement en ligne,Casablanca,en ligne,,voyage,iOS,6,0
+T000521,C8923,02/08/2025,20:26:49,3962.84,MAD,virement,Tanger,en ligne,MasterCard,mode,Android,6,0
+T000522,C6586,14/07/2025,17:02:19,7436.21,,virement,Casablanca,application mobile,Visa,alimentaire,Web,4,0
+T000523,C5309,18/07/2025,04:12:49,4768.71,MAD,virement,,guichet,Amex,électronique,iOS,1,0
+T000524,C8893,14/09/2025,03:24:10,5728.77,USD,retrait,Marrakech,en ligne,Cash,alimentaire,Android,1,0
+T000525,C7403,30/07/2025,14:03:17,3175.84,EUR,retrait,Fès,carte,Cash,alimentaire,iOS,8,0
+T000526,C4667,29/07/2025,01:19:12,1455.83,USD,retrait,Tanger,en ligne,,électronique,Web,9,0
+T000527,C1150,23/09/2025,07:28:07,2705.99,EUR,paiement en ligne,Fès,guichet,MasterCard,santé,iOS,5,0
+T000528,C1742,14/07/2025,03:56:05,8603.82,EUR,paiement en ligne,Marrakech,carte,Cash,voyage,Web,10,0
+T000529,C4549,23/09/2025,00:05:11,6044.05,MAD,retrait,Marrakech,carte,Cash,mode,Web,10,1
+T000530,C5496,23/09/2025,22:34:07,3810.99,USD,paiement en ligne,Rabat,guichet,Amex,électronique,iOS,7,0
+T000531,C1241,25/08/2025,02:54:22,7909.56,MAD,paiement en ligne,Tanger,guichet,MasterCard,voyage,Web,6,0
+T000532,C2012,16/07/2025,00:48:04,691.35,MAD,virement,Rabat,application mobile,Cash,voyage,ATM,10,0
+T000533,C6634,15/07/2025,22:55:03,2576.22,EUR,paiement en ligne,Marrakech,en ligne,Visa,alimentaire,Android,7,0
+T000534,C7012,27/07/2025,04:10:59,2339.53,MAD,retrait,Fès,en ligne,MasterCard,santé,iOS,10,0
+T000535,C1238,23/08/2025,19:48:05,9854.38,MAD,retrait,Marrakech,en ligne,Amex,santé,ATM,10,0
+T000536,C5061,15/07/2025,00:58:04,7075.68,MAD,paiement en ligne,Tanger,application mobile,Amex,mode,Web,2,0
+T000537,C1647,11/08/2025,03:19:01,6196.97,MAD,virement,Tanger,guichet,Amex,santé,Web,7,0
+T000538,C6787,11/07/2025,02:29:07,99.6,EUR,paiement en ligne,Fès,en ligne,MasterCard,alimentaire,Android,8,0
+T000539,C7672,19/08/2025,16:31:31,1883.88,MAD,virement,Marrakech,en ligne,Amex,mode,Android,9,0
+T000540,C7954,02/07/2025,14:29:49,6373.64,EUR,retrait,Tanger,en ligne,Amex,santé,iOS,4,1
+T000541,C5785,04/09/2025,11:17:44,3828.21,MAD,paiement en ligne,Marrakech,application mobile,Visa,santé,Web,9,0
+T000542,C6031,06/07/2025,05:58:34,9246.59,EUR,paiement en ligne,Marrakech,guichet,Amex,alimentaire,ATM,5,0
+T000543,C8412,18/07/2025,02:57:05,7659.01,MAD,paiement en ligne,Casablanca,en ligne,Visa,électronique,ATM,4,0
+T000544,C5899,17/07/2025,13:22:46,4501.47,USD,paiement en ligne,Marrakech,en ligne,,alimentaire,ATM,2,0
+T000545,C4570,15/09/2025,05:48:02,7507.67,MAD,paiement en ligne,Marrakech,carte,MasterCard,santé,Android,4,0
+T000546,C7036,05/07/2025,14:23:37,9755.27,MAD,virement,Fès,carte,Amex,voyage,ATM,10,0
+T000547,C5726,09/08/2025,16:47:24,4636.76,MAD,paiement en ligne,Marrakech,application mobile,MasterCard,alimentaire,iOS,8,0
+T000548,C7739,24/08/2025,20:35:52,6443.13,,virement,Rabat,en ligne,MasterCard,santé,Android,8,0
+T000549,C5197,17/08/2025,11:28:18,9190.71,MAD,paiement en ligne,,en ligne,Visa,alimentaire,Web,9,0
+T000550,C7952,01/09/2025,00:07:38,,EUR,virement,Fès,en ligne,Cash,mode,iOS,3,0
+T000551,C1358,12/09/2025,06:39:26,8871.25,USD,paiement en ligne,Fès,guichet,Cash,santé,Android,7,0
+T000552,C1291,06/08/2025,20:19:31,1020.57,EUR,paiement en ligne,Casablanca,carte,Amex,mode,Web,4,0
+T000553,C1792,15/09/2025,12:13:56,6502.06,MAD,retrait,Tanger,carte,MasterCard,voyage,Web,9,0
+T000554,C5449,30/07/2025,14:11:42,7839.24,MAD,paiement en ligne,Tanger,en ligne,Amex,santé,ATM,5,0
+T000555,C6671,29/09/2025,10:58:24,6165.33,EUR,virement,Tanger,carte,,santé,Web,9,0
+T000556,C2730,16/08/2025,03:06:26,,EUR,paiement en ligne,Rabat,carte,Cash,mode,Android,8,0
+T000557,C2245,06/09/2025,21:47:42,,MAD,retrait,Fès,en ligne,Visa,électronique,iOS,8,0
+T000558,C7882,19/09/2025,18:51:20,1559.05,USD,retrait,Tanger,carte,Amex,mode,ATM,10,0
+T000559,C7004,11/09/2025,23:01:10,2194.93,MAD,retrait,Marrakech,guichet,Cash,électronique,iOS,8,1
+T000560,C6187,17/09/2025,20:35:28,2735.5,EUR,paiement en ligne,Casablanca,en ligne,Cash,mode,iOS,4,0
+T000561,C4906,19/08/2025,06:34:04,5997.9,USD,paiement en ligne,Fès,guichet,Amex,voyage,ATM,6,0
+T000562,C4361,04/07/2025,06:21:10,4446.92,EUR,paiement en ligne,Marrakech,application mobile,Amex,mode,Android,5,0
+T000563,C1164,15/08/2025,05:40:25,2482.53,MAD,paiement en ligne,Marrakech,carte,Visa,voyage,ATM,1,0
+T000564,C2504,17/07/2025,22:24:47,8833.95,MAD,paiement en ligne,Marrakech,guichet,Amex,voyage,Web,6,0
+T000565,C8175,20/09/2025,13:26:46,3770.52,MAD,virement,Casablanca,application mobile,Cash,mode,Web,5,0
+T000566,C3712,22/07/2025,10:25:15,4488.02,EUR,paiement en ligne,Rabat,guichet,Cash,voyage,iOS,4,0
+T000567,C6636,21/07/2025,23:48:25,4126.53,MAD,retrait,Casablanca,guichet,Amex,mode,Android,2,0
+T000568,C6630,23/07/2025,14:37:09,1860.33,EUR,paiement en ligne,,en ligne,Visa,voyage,ATM,6,0
+T000569,C3475,29/08/2025,21:22:45,7329.69,USD,paiement en ligne,Rabat,application mobile,Cash,voyage,Web,6,0
+T000570,C2634,22/08/2025,23:55:14,4512.16,MAD,paiement en ligne,Fès,application mobile,Cash,alimentaire,Web,2,0
+T000571,C6533,26/09/2025,01:48:47,211.76,MAD,paiement en ligne,Casablanca,en ligne,Visa,voyage,Android,7,0
+T000572,C1748,08/08/2025,08:55:50,9641.94,EUR,paiement en ligne,Tanger,carte,Cash,alimentaire,Android,2,0
+T000573,C4958,26/07/2025,17:43:41,8166.85,MAD,paiement en ligne,Marrakech,application mobile,Visa,santé,Web,2,0
+T000574,C8104,05/07/2025,19:23:19,7249.42,MAD,paiement en ligne,Marrakech,carte,Amex,mode,iOS,5,0
+T000575,C6690,01/07/2025,03:46:57,,MAD,virement,Marrakech,en ligne,Cash,alimentaire,Android,4,0
+T000576,C7113,04/08/2025,07:19:41,9072.73,MAD,paiement en ligne,Marrakech,application mobile,Cash,voyage,Android,10,0
+T000577,C1666,24/09/2025,13:16:38,3408.02,EUR,paiement en ligne,Tanger,guichet,Cash,santé,iOS,1,0
+T000578,C2598,18/08/2025,19:27:51,6129.04,MAD,paiement en ligne,Marrakech,guichet,,électronique,iOS,4,0
+T000579,C3200,21/09/2025,02:58:52,6107.64,MAD,paiement en ligne,Marrakech,guichet,Visa,alimentaire,Android,8,1
+T000580,C3338,10/07/2025,14:34:04,2709.63,MAD,retrait,Rabat,application mobile,MasterCard,voyage,ATM,3,0
+T000581,C2552,09/07/2025,07:23:52,2258.42,MAD,paiement en ligne,Tanger,carte,Amex,voyage,Web,10,0
+T000582,C8776,15/09/2025,05:27:45,1183.38,MAD,retrait,Marrakech,carte,Amex,santé,iOS,8,0
+T000583,C2319,10/07/2025,12:17:12,6610.18,EUR,paiement en ligne,Casablanca,application mobile,MasterCard,santé,ATM,10,0
+T000584,C6665,05/07/2025,09:39:18,7820.14,MAD,paiement en ligne,Tanger,application mobile,Amex,santé,iOS,10,0
+T000585,C5694,07/08/2025,15:21:45,7621.48,MAD,virement,Fès,application mobile,Visa,voyage,Android,2,1
+T000586,C5884,24/09/2025,07:33:12,3196.94,USD,paiement en ligne,Casablanca,application mobile,Cash,alimentaire,ATM,5,0
+T000587,C2717,02/09/2025,19:22:27,2092.34,MAD,retrait,rabat,application mobile,Cash,mode,Android,8,0
+T000588,C3461,10/07/2025,01:19:41,4563.46,EUR,paiement en ligne,Casablanca,application mobile,Cash,voyage,Web,1,0
+T000589,C5851,16/09/2025,20:58:39,5490.79,MAD,virement,Marrakech,carte,Visa,électronique,Android,5,0
+T000590,C3393,16/09/2025,00:20:54,9194.92,MAD,paiement en ligne,,en ligne,Cash,mode,iOS,7,0
+T000591,C6552,12/09/2025,17:04:06,8754.49,MAD,paiement en ligne,Casablanca,en ligne,Visa,mode,ATM,8,0
+T000592,C1316,22/09/2025,08:22:17,9164.78,EUR,retrait,Tanger,application mobile,Cash,alimentaire,iOS,5,0
+T000593,C1582,23/07/2025,09:31:59,8510.11,EUR,paiement en ligne,Tanger,guichet,Cash,mode,ATM,9,0
+T000594,C6827,29/09/2025,00:05:34,9647.58,MAD,paiement en ligne,Rabat,application mobile,MasterCard,mode,ATM,7,0
+T000595,C5934,30/07/2025,16:18:14,4681.72,MAD,virement,Tanger,application mobile,MasterCard,voyage,Android,1,0
+T000596,C1345,12/09/2025,03:09:17,522.36,MAD,retrait,Marrakech,carte,Visa,voyage,Android,3,0
+T000597,C8192,23/08/2025,15:30:20,881.44,MAD,retrait,Rabat,application mobile,Visa,mode,ATM,10,0
+T000598,C1038,10/09/2025,17:43:33,3933.25,EUR,retrait,Tanger,guichet,Cash,alimentaire,Web,1,0
+T000599,C8644,27/08/2025,20:58:17,2613.99,EUR,virement,Rabat,guichet,MasterCard,santé,ATM,2,0
+T000600,C6835,29/08/2025,16:23:37,1740.91,USD,virement,Fès,application mobile,Visa,mode,Web,4,0
+T000601,C8905,26/08/2025,07:51:26,9534.38,MAD,retrait,Marrakech,application mobile,Amex,santé,Android,10,0
+T000602,C8590,10/09/2025,17:12:36,,EUR,paiement en ligne,Fès ,en ligne,Amex,électronique,ATM,8,0
+T000603,C3505,06/09/2025,19:46:09,9595.82,,paiement en ligne,Tanger,application mobile,Amex,mode,iOS,2,0
+T000604,C7052,13/07/2025,07:33:37,,MAD,retrait,Tanger,guichet,Cash,mode,Android,4,0
+T000605,C2687,14/09/2025,02:45:55,6427.41,USD,virement,Tanger,application mobile,Amex,voyage,Android,10,0
+T000606,C4773,19/08/2025,21:45:08,6776.39,MAD,paiement en ligne,Tanger,carte,Amex,alimentaire,Web,3,0
+T000607,C2920,30/07/2025,03:31:19,3348.17,,paiement en ligne,Tanger,carte,MasterCard,alimentaire,iOS,6,0
+T000608,C4888,17/08/2025,14:15:41,,EUR,paiement en ligne,Rabat,en ligne,Amex,électronique,Web,5,0
+T000609,C7978,27/09/2025,05:31:37,1907.59,USD,paiement en ligne,Tanger,guichet,Visa,santé,ATM,8,0
+T000610,C4489,17/09/2025,03:49:40,9380.17,MAD,virement,Rabat,carte,MasterCard,électronique,ATM,8,0
+T000611,C1739,15/09/2025,18:58:33,3052.84,MAD,paiement en ligne,Fès,application mobile,Amex,alimentaire,iOS,9,0
+T000612,C3597,12/08/2025,03:55:40,2589.11,EUR,retrait,Tanger,en ligne,MasterCard,électronique,iOS,2,0
+T000613,C7292,11/09/2025,16:10:36,7126.07,,retrait,Marrakech,en ligne,MasterCard,voyage,iOS,5,0
+T000614,C5173,05/08/2025,16:35:04,6581.66,MAD,virement,Tanger,carte,Cash,voyage,Android,7,0
+T000615,C5481,02/09/2025,01:06:45,4540.42,EUR,paiement en ligne,Tanger,guichet,Visa,alimentaire,iOS,5,0
+T000616,C4449,28/08/2025,04:40:26,6342.84,MAD,virement,Marrakech,application mobile,MasterCard,mode,Web,7,0
+T000617,C3342,23/07/2025,19:59:03,1636.96,MAD,retrait,Fès,en ligne,Cash,mode,Web,7,0
+T000618,C5785,25/07/2025,12:03:24,6749.62,EUR,retrait,Casablanca,guichet,Amex,voyage,Android,4,0
+T000619,C6064,06/07/2025,02:39:26,2742.58,,paiement en ligne,Fès,en ligne,MasterCard,voyage,Android,2,0
+T000620,C8184,13/07/2025,23:56:05,2764.72,MAD,paiement en ligne,,carte,,santé,ATM,10,0
+T000621,C5942,09/08/2025,06:50:59,1663.69,USD,retrait,Marrakech,application mobile,MasterCard,santé,Android,9,0
+T000622,C8960,13/08/2025,00:23:13,3357.15,EUR,paiement en ligne,Rabat,en ligne,Visa,santé,ATM,9,0
+T000623,C7612,16/07/2025,22:06:19,3345.95,,paiement en ligne,Tanger,guichet,Cash,électronique,Android,3,0
+T000624,C1629,08/08/2025,00:55:26,,MAD,retrait,Casablanca,application mobile,Amex,santé,iOS,4,0
+T000625,C4137,25/08/2025,13:55:49,1944.67,USD,retrait,Tanger,en ligne,Visa,voyage,iOS,4,0
+T000626,C4077,22/07/2025,23:34:44,1970.42,MAD,paiement en ligne,Tanger,application mobile,Amex,électronique,iOS,1,0
+T000627,C1024,01/08/2025,13:58:46,5440.3,,paiement en ligne,Rabat,application mobile,Visa,mode,iOS,2,0
+T000628,C2445,03/08/2025,14:00:14,1332.33,MAD,paiement en ligne,Tanger,en ligne,Visa,mode,Web,4,0
+T000629,C7097,16/08/2025,09:36:50,6904.53,EUR,virement,Rabat,en ligne,Cash,santé,Android,10,0
+T000630,C3816,03/08/2025,03:02:49,9442.27,USD,virement,,carte,Cash,santé,iOS,3,0
+T000631,C2183,06/09/2025,13:56:27,4296.62,EUR,paiement en ligne,Tanger,en ligne,Amex,électronique,iOS,6,0
+T000632,C3299,31/07/2025,21:40:32,9016.0,EUR,paiement en ligne,Tanger,carte,Visa,voyage,Web,6,0
+T000633,C3197,09/08/2025,02:54:02,1028.25,MAD,paiement en ligne,Fès,en ligne,MasterCard,alimentaire,ATM,4,0
+T000634,C2396,04/08/2025,21:33:45,477.43,MAD,paiement en ligne,Fès,carte,Cash,alimentaire,iOS,10,0
+T000635,C1809,17/07/2025,09:04:57,7227.62,MAD,virement,Rabat,guichet,Cash,voyage,Web,1,1
+T000636,C7112,02/09/2025,12:01:28,7622.16,MAD,paiement en ligne,Fès,carte,Visa,alimentaire,iOS,9,0
+T000637,C7596,22/07/2025,03:20:32,8438.43,MAD,paiement en ligne,Fès,application mobile,Visa,voyage,Web,8,0
+T000638,C4970,28/07/2025,14:44:29,615.34,EUR,paiement en ligne,Fès,guichet,Visa,électronique,Android,4,0
+T000639,C5923,11/09/2025,04:09:04,7780.23,EUR,paiement en ligne,Fès,carte,Visa,mode,iOS,8,0
+T000640,C8353,26/09/2025,06:51:37,3796.56,EUR,virement,Rabat,carte,MasterCard,santé,Web,5,0
+T000641,C7741,31/08/2025,17:14:43,3068.21,,retrait,Rabat,application mobile,Amex,santé,iOS,10,0
+T000642,C1260,23/09/2025,01:29:55,1771.59,MAD,retrait,Tanger,en ligne,Cash,voyage,iOS,1,0
+T000643,C8623,17/09/2025,10:12:55,9960.36,MAD,paiement en ligne,Fès,en ligne,MasterCard,mode,iOS,1,0
+T000644,C1535,14/08/2025,14:27:29,683.45,MAD,virement,Marrakech,guichet,MasterCard,voyage,iOS,6,0
+T000645,C1212,09/09/2025,03:27:57,8278.73,MAD,paiement en ligne,Rabat,carte,Amex,électronique,Android,10,1
+T000646,C4226,31/07/2025,07:00:31,6412.97,MAD,virement,Tanger,application mobile,Amex,santé,Web,1,0
+T000647,C6966,12/08/2025,08:34:38,7364.05,MAD,virement,Casablanca,guichet,Amex,alimentaire,Web,8,0
+T000648,C1642,19/08/2025,15:47:36,7131.59,EUR,paiement en ligne,Casablanca,en ligne,,alimentaire,Web,10,0
+T000649,C3343,27/09/2025,23:56:59,8591.42,MAD,virement,Rabat,carte,MasterCard,alimentaire,iOS,5,0
+T000650,C3101,17/09/2025,20:19:44,1878.73,MAD,paiement en ligne,Fès,carte,Cash,mode,Android,9,0
+T000651,C4179,15/08/2025,04:52:07,58.2,MAD,retrait,Rabat,guichet,Amex,électronique,iOS,8,0
+T000652,C8888,30/08/2025,00:52:04,6005.36,,paiement en ligne,Casablanca,en ligne,Cash,santé,ATM,3,0
+T000653,C3651,19/07/2025,01:59:24,3570.89,MAD,paiement en ligne,Rabat,application mobile,Cash,voyage,Android,9,0
+T000654,C2671,13/09/2025,14:22:30,1281.68,MAD,paiement en ligne,Tanger,application mobile,Visa,alimentaire,Android,7,0
+T000655,C1978,20/08/2025,03:51:40,1902.08,,paiement en ligne,Tanger,carte,Cash,santé,Web,1,0
+T000656,C2584,19/08/2025,05:33:28,3350.91,MAD,paiement en ligne,Fès,carte,MasterCard,électronique,ATM,6,0
+T000657,C2065,09/09/2025,20:03:30,748.82,,paiement en ligne,Fès,guichet,Cash,voyage,Web,7,0
+T000658,C5589,28/08/2025,20:16:55,,,retrait,Rabat,guichet,Cash,santé,Android,9,0
+T000659,C4364,07/07/2025,20:40:20,9164.46,MAD,paiement en ligne,Rabat,en ligne,Visa,mode,iOS,8,0
+T000660,C4983,27/07/2025,06:09:29,3155.42,MAD,paiement en ligne,Tanger,en ligne,Cash,électronique,ATM,5,0
+T000661,C7657,17/07/2025,14:26:33,9823.2,MAD,virement,Fès,guichet,MasterCard,électronique,ATM,3,0
+T000662,C5643,06/09/2025,14:46:28,9645.45,MAD,virement,,guichet,Amex,santé,Android,2,0
+T000663,C2241,04/07/2025,04:08:58,1468.58,EUR,paiement en ligne,Marrakech,en ligne,Cash,voyage,Web,1,0
+T000664,C4013,19/07/2025,13:29:57,7163.5,,paiement en ligne,Fès,application mobile,Cash,alimentaire,iOS,7,0
+T000665,C3500,24/08/2025,12:12:30,6028.01,EUR,retrait,Marrakech,guichet,Visa,électronique,Web,10,0
+T000666,C7614,02/09/2025,09:32:27,6921.94,MAD,retrait,Fès,carte,Amex,santé,ATM,1,0
+T000667,C3456,16/08/2025,18:14:35,1007.1,MAD,paiement en ligne,Fès,guichet,MasterCard,santé,Web,8,0
+T000668,C2108,18/09/2025,16:57:10,,MAD,retrait,Tanger,guichet,MasterCard,mode,iOS,6,0
+T000669,C6888,23/09/2025,12:04:25,812.55,MAD,paiement en ligne,Tanger,application mobile,Amex,électronique,Web,2,0
+T000670,C4427,13/07/2025,17:57:13,6061.14,MAD,paiement en ligne,Rabat,carte,Amex,santé,iOS,3,0
+T000671,C1766,26/09/2025,18:47:08,9866.58,USD,retrait,Fès,application mobile,MasterCard,alimentaire,Web,3,0
+T000672,C6518,26/08/2025,13:51:05,6736.25,EUR,retrait,Casablanca,guichet,Visa,alimentaire,Web,7,0
+T000673,C2684,28/08/2025,06:51:35,7122.08,USD,virement,Marrakech,guichet,Amex,voyage,Web,3,1
+T000674,C7945,09/07/2025,18:11:00,9846.62,MAD,paiement en ligne,Marrakech,guichet,Visa,mode,Web,9,0
+T000675,C7659,27/08/2025,17:55:38,6796.21,EUR,paiement en ligne,Marrakech,carte,Visa,alimentaire,Web,4,0
+T000676,C3956,05/09/2025,23:35:25,449.81,MAD,paiement en ligne,Rabat,guichet,Cash,électronique,iOS,2,0
+T000677,C5444,23/08/2025,03:57:21,8676.71,EUR,paiement en ligne,Marrakech,guichet,Amex,voyage,Web,1,0
+T000678,C5541,08/07/2025,10:52:46,3678.55,USD,paiement en ligne,Rabat,en ligne,MasterCard,voyage,iOS,5,0
+T000679,C6227,18/08/2025,22:34:32,93.42,EUR,paiement en ligne,,carte,MasterCard,mode,Web,5,0
+T000680,C1553,25/09/2025,12:22:44,5096.98,USD,retrait,Casablanca,carte,MasterCard,alimentaire,Web,8,1
+T000681,C3598,05/09/2025,22:07:42,9373.3,,retrait,Fès,carte,Cash,voyage,Android,5,0
+T000682,C2362,13/07/2025,00:06:01,2610.44,MAD,paiement en ligne,Fès,application mobile,Cash,électronique,Android,2,0
+T000683,C6579,27/09/2025,00:23:12,4940.56,EUR,paiement en ligne,Marrakech,application mobile,Cash,électronique,Web,3,0
+T000684,C1553,27/09/2025,19:48:34,1779.08,MAD,retrait,,application mobile,MasterCard,santé,Web,6,0
+T000685,C5135,16/07/2025,08:30:58,624.04,USD,paiement en ligne,Tanger,en ligne,Visa,mode,iOS,4,0
+T000686,C6823,12/09/2025,12:28:09,851.42,EUR,virement,Fès,application mobile,Cash,alimentaire,ATM,7,0
+T000687,C8587,07/08/2025,10:14:06,7283.76,MAD,paiement en ligne,Tanger,guichet,,santé,Web,10,0
+T000688,C3304,24/08/2025,09:33:56,8647.54,MAD,retrait,Rabat,guichet,Amex,voyage,iOS,4,0
+T000689,C1063,10/08/2025,22:38:58,1475.82,MAD,virement,Casablanca,guichet,Amex,santé,iOS,6,0
+T000690,C6789,11/09/2025,02:58:10,2918.77,MAD,retrait,Rabat,guichet,Cash,santé,ATM,9,0
+T000691,C1012,30/09/2025,18:43:24,1990.54,MAD,retrait,Casablanca,application mobile,MasterCard,mode,ATM,3,0
+T000692,C1531,12/09/2025,21:36:37,317.21,EUR,retrait,Marrakech,carte,Visa,électronique,Web,6,0
+T000693,C8923,24/09/2025,15:54:11,5556.64,MAD,paiement en ligne,Tanger,application mobile,Cash,voyage,ATM,4,0
+T000694,C7900,26/09/2025,09:25:19,,EUR,retrait,Marrakech,application mobile,Visa,santé,iOS,7,0
+T000695,C6660,09/07/2025,03:56:23,6496.38,MAD,virement,Marrakech,guichet,Visa,mode,Android,8,0
+T000696,C7684,24/07/2025,16:22:38,3911.13,MAD,virement,Fès,carte,Amex,électronique,Web,2,0
+T000697,C1602,05/09/2025,11:07:18,5572.35,MAD,paiement en ligne,Tanger,carte,Cash,électronique,Web,2,0
+T000698,C1711,24/08/2025,03:25:24,986.29,USD,paiement en ligne,Casablanca,guichet,Visa,santé,ATM,1,0
+T000699,C3406,05/07/2025,08:07:17,1585.32,MAD,retrait,Marrakech,carte,Amex,santé,ATM,1,0
+T000700,C1190,09/07/2025,23:07:45,,MAD,retrait,Tanger,carte,MasterCard,voyage,iOS,1,0
+T000701,C8106,17/08/2025,06:52:09,7627.0,MAD,paiement en ligne,Tanger,application mobile,Amex,voyage,Web,8,0
+T000702,C1450,26/08/2025,04:47:13,9231.25,EUR,paiement en ligne,Marrakech,application mobile,MasterCard,voyage,iOS,10,0
+T000703,C5352,16/07/2025,16:13:14,9170.97,MAD,paiement en ligne,Marrakech,carte,MasterCard,mode,iOS,5,0
+T000704,C7829,16/07/2025,04:50:54,6511.46,EUR,paiement en ligne,Marrakech,application mobile,Amex,voyage,Android,9,0
+T000705,C6879,12/07/2025,22:04:56,9285.97,EUR,paiement en ligne,Casablanca,en ligne,Cash,électronique,ATM,8,1
+T000706,C2877,21/08/2025,20:17:30,4196.21,EUR,paiement en ligne,Casablanca,application mobile,Cash,alimentaire,iOS,9,0
+T000707,C4762,01/07/2025,23:42:09,85.98,MAD,paiement en ligne,Marrakech,guichet,Amex,mode,Android,8,0
+T000708,C5386,22/08/2025,21:18:45,672.58,MAD,virement,Fès,guichet,Amex,électronique,Web,2,0
+T000709,C7143,13/08/2025,05:43:29,1139.4,MAD,paiement en ligne,Rabat,application mobile,Amex,voyage,ATM,6,0
+T000710,C4409,12/08/2025,05:52:50,998.77,MAD,paiement en ligne,Casablanca,guichet,Visa,électronique,Web,6,0
+T000711,C3280,01/09/2025,08:03:21,3549.44,EUR,paiement en ligne,Tanger,application mobile,Visa,alimentaire,Android,7,0
+T000712,C7364,18/08/2025,11:01:59,7027.64,MAD,paiement en ligne,Marrakech,guichet,Amex,santé,Android,8,0
+T000713,C8091,05/09/2025,21:56:48,7916.96,MAD,virement,Marrakech,guichet,MasterCard,alimentaire,Web,2,0
+T000714,C4911,09/09/2025,17:31:13,5922.62,MAD,virement,Rabat,guichet,Visa,mode,ATM,7,0
+T000715,C1224,23/09/2025,15:30:43,1507.04,MAD,paiement en ligne,Tanger,guichet,Visa,santé,Web,9,1
+T000716,C5005,12/09/2025,21:27:17,7491.62,MAD,paiement en ligne,Rabat,application mobile,Amex,voyage,ATM,2,0
+T000717,C8114,17/08/2025,15:26:20,3580.28,EUR,paiement en ligne,Rabat,en ligne,Cash,voyage,iOS,5,0
+T000718,C8912,15/08/2025,09:41:15,179.28,,paiement en ligne,,carte,Visa,santé,Android,9,0
+T000719,C4208,22/07/2025,09:34:40,2841.86,USD,paiement en ligne,,application mobile,Visa,santé,ATM,1,0
+T000720,C2201,25/08/2025,12:09:15,3339.48,EUR,paiement en ligne,Fès,guichet,Visa,mode,iOS,2,0
+T000721,C5577,13/07/2025,02:37:38,2778.74,MAD,paiement en ligne,Rabat,carte,Amex,électronique,Android,9,0
+T000722,C7645,24/09/2025,17:40:34,8128.11,MAD,retrait,Tanger,guichet,Visa,électronique,iOS,2,0
+T000723,C8560,16/09/2025,15:06:45,7611.27,MAD,paiement en ligne,Rabat,en ligne,MasterCard,mode,Android,8,0
+T000724,C1413,12/07/2025,17:22:59,6970.74,MAD,paiement en ligne,Casablanca,carte,MasterCard,mode,ATM,10,0
+T000725,C3324,11/09/2025,12:47:00,1433.1,MAD,paiement en ligne,Fès,application mobile,Amex,mode,iOS,5,1
+T000726,C4821,11/07/2025,18:37:59,8087.95,USD,paiement en ligne,Tanger,carte,Visa,alimentaire,ATM,5,0
+T000727,C1786,05/09/2025,22:08:06,6787.9,EUR,paiement en ligne,Tanger,guichet,Visa,santé,Android,5,0
+T000728,C8090,09/07/2025,13:02:31,1988.63,MAD,paiement en ligne,Tanger,en ligne,Amex,alimentaire,Web,4,0
+T000729,C1897,14/08/2025,10:34:20,6498.53,MAD,paiement en ligne,Marrakech,application mobile,Amex,électronique,ATM,4,0
+T000730,C6321,30/08/2025,02:27:38,4860.94,MAD,paiement en ligne,,application mobile,,voyage,iOS,6,0
+T000731,C8349,06/09/2025,18:57:43,4421.53,USD,virement,Rabat,application mobile,Amex,voyage,iOS,9,0
+T000732,C6481,08/08/2025,21:31:51,1165.63,MAD,virement,Fès,guichet,Amex,voyage,Web,10,0
+T000733,C7105,23/09/2025,16:55:24,5207.13,EUR,paiement en ligne,Fès,carte,Amex,alimentaire,Web,9,0
+T000734,C3106,10/09/2025,20:12:55,1044.32,EUR,paiement en ligne,Marrakech,guichet,Cash,voyage,ATM,2,0
+T000735,C7619,20/07/2025,20:26:19,1684.32,MAD,retrait,Rabat,en ligne,Cash,alimentaire,Android,4,0
+T000736,C4348,31/08/2025,19:08:12,1368.84,MAD,retrait,Tanger,en ligne,Visa,mode,ATM,8,0
+T000737,C1490,06/09/2025,12:34:22,9543.38,MAD,paiement en ligne,,guichet,Amex,électronique,Android,6,0
+T000738,C3932,31/07/2025,02:11:31,2884.4,EUR,paiement en ligne,Casablanca,carte,Cash,alimentaire,iOS,4,0
+T000739,C3798,06/09/2025,00:29:40,3584.28,MAD,paiement en ligne,Fès,en ligne,Cash,alimentaire,iOS,4,0
+T000740,C5171,21/09/2025,04:20:49,3254.7,EUR,retrait,Casablanca,carte,Cash,alimentaire,iOS,2,0
+T000741,C3118,14/09/2025,10:11:13,8987.59,EUR,paiement en ligne,Tanger,guichet,Cash,électronique,Android,4,0
+T000742,C4697,09/09/2025,17:05:18,5651.51,EUR,paiement en ligne,Tanger,application mobile,Cash,santé,ATM,5,0
+T000743,C4423,28/08/2025,10:30:56,9195.64,MAD,paiement en ligne,Rabat,guichet,,voyage,Android,5,1
+T000744,C3615,25/07/2025,00:56:26,3034.25,MAD,paiement en ligne,,en ligne,Cash,alimentaire,ATM,6,0
+T000745,C6569,12/09/2025,05:11:14,1192.61,,paiement en ligne,Rabat,guichet,Amex,alimentaire,Android,3,0
+T000746,C3443,03/08/2025,23:24:59,5584.37,MAD,retrait,Casablanca,application mobile,Amex,électronique,Web,3,0
+T000747,C7126,18/08/2025,23:13:26,3488.09,EUR,paiement en ligne,Rabat,guichet,Visa,voyage,Android,9,0
+T000748,C3006,29/07/2025,09:48:59,8028.97,MAD,paiement en ligne,Casablanca,carte,Amex,alimentaire,ATM,5,0
+T000749,C7919,29/07/2025,19:24:55,8800.26,MAD,paiement en ligne,Casablanca,application mobile,Visa,santé,Web,3,0
+T000750,C3920,15/07/2025,17:58:54,4752.11,EUR,virement,Casablanca,guichet,Visa,électronique,iOS,7,0
+T000751,C1325,27/09/2025,22:14:34,9715.02,MAD,paiement en ligne,Casablanca,carte,Amex,mode,Android,6,0
+T000752,C2199,14/07/2025,21:04:47,5552.48,MAD,paiement en ligne,Rabat,en ligne,Cash,voyage,ATM,6,0
+T000753,C7450,08/07/2025,15:34:57,2745.66,MAD,paiement en ligne,Rabat,guichet,MasterCard,voyage,ATM,3,0
+T000754,C7976,25/09/2025,09:39:16,4915.31,MAD,virement,Tanger,guichet,Visa,voyage,iOS,8,0
+T000755,C2695,21/08/2025,15:59:02,421.24,EUR,retrait,Rabat,carte,MasterCard,alimentaire,ATM,2,0
+T000756,C5816,10/08/2025,07:52:19,8049.81,MAD,virement,rabat,application mobile,Amex,alimentaire,Android,9,0
+T000757,C5594,06/09/2025,08:53:38,1059.28,MAD,retrait,Casablanca,guichet,Cash,électronique,ATM,5,0
+T000758,C2070,05/08/2025,14:38:32,3122.05,MAD,paiement en ligne,Tanger,guichet,Cash,électronique,Android,5,0
+T000759,C4615,12/07/2025,13:21:04,5674.9,USD,paiement en ligne,Marrakech,application mobile,MasterCard,électronique,iOS,4,0
+T000760,C6550,06/09/2025,13:25:33,477.6,MAD,paiement en ligne,Fès,guichet,Visa,santé,Android,5,0
+T000761,C8737,17/07/2025,09:08:10,839.2,USD,retrait,Fès,carte,MasterCard,électronique,ATM,7,0
+T000762,C7781,20/08/2025,09:25:30,6976.36,USD,retrait,Fès,carte,Visa,santé,Web,5,0
+T000763,C1782,26/09/2025,00:21:34,764.18,MAD,paiement en ligne,Fès,en ligne,MasterCard,mode,Web,2,0
+T000764,C2900,25/09/2025,14:02:38,4796.97,EUR,virement,Fès,application mobile,Cash,santé,ATM,6,0
+T000765,C4493,03/08/2025,13:12:24,3420.02,EUR,paiement en ligne,Rabat,guichet,Amex,mode,ATM,3,0
+T000766,C2204,10/09/2025,22:32:24,2319.39,MAD,paiement en ligne,Tanger,carte,Amex,alimentaire,Web,2,0
+T000767,C5565,26/08/2025,12:22:40,1928.35,MAD,paiement en ligne,Tanger,guichet,,santé,iOS,9,0
+T000768,C1068,14/08/2025,11:59:44,7645.94,EUR,virement,Marrakech,application mobile,MasterCard,voyage,iOS,4,0
+T000769,C1908,13/07/2025,01:28:48,9517.84,EUR,virement,Fès,carte,Cash,électronique,ATM,6,0
+T000770,C1378,04/08/2025,04:57:20,1444.79,EUR,paiement en ligne,Rabat,en ligne,MasterCard,voyage,ATM,2,0
+T000771,C3363,29/08/2025,08:39:25,9598.83,USD,virement,Fès,en ligne,Cash,santé,iOS,4,0
+T000772,C7098,29/09/2025,09:02:19,5967.89,MAD,virement,Casablanca,application mobile,MasterCard,mode,Web,4,0
+T000773,C2418,01/07/2025,08:12:31,6434.52,EUR,virement,Fès,carte,MasterCard,électronique,Android,2,0
+T000774,C8897,05/09/2025,09:42:07,7113.77,EUR,virement,Fès,guichet,Amex,électronique,Web,10,0
+T000775,C3156,16/09/2025,18:32:25,7055.98,MAD,paiement en ligne,Rabat,en ligne,Cash,mode,Web,4,0
+T000776,C1359,26/09/2025,03:18:11,8207.12,MAD,retrait,Casablanca,en ligne,Amex,voyage,ATM,6,1
+T000777,C3683,08/08/2025,07:31:31,4860.51,MAD,retrait,Tanger,application mobile,MasterCard,électronique,Web,6,0
+T000778,C6984,11/07/2025,03:54:51,5356.92,EUR,retrait,Marrakech,application mobile,Cash,voyage,iOS,5,1
+T000779,C1853,25/07/2025,07:23:59,3272.08,MAD,paiement en ligne,Marrakech,guichet,Amex,électronique,Web,6,0
+T000780,C1574,17/09/2025,16:02:26,1097.31,EUR,retrait,Casablanca,en ligne,Cash,santé,iOS,6,0
+T000781,C7794,19/09/2025,01:18:03,6663.17,MAD,virement,Casablanca,guichet,Amex,alimentaire,ATM,1,0
+T000782,C5737,28/08/2025,08:56:13,384.42,MAD,paiement en ligne,Marrakech,en ligne,Cash,santé,iOS,7,0
+T000783,C3745,12/07/2025,00:45:06,2792.57,EUR,virement,Marrakech,carte,Amex,santé,Web,2,0
+T000784,C7048,12/07/2025,22:50:45,987.59,MAD,paiement en ligne,Rabat,carte,Amex,voyage,Android,5,0
+T000785,C7754,13/08/2025,17:54:59,1947.74,USD,paiement en ligne,Fès,application mobile,MasterCard,voyage,Web,4,0
+T000786,C3873,24/08/2025,05:07:33,6405.37,MAD,paiement en ligne,Rabat,guichet,Visa,santé,ATM,5,0
+T000787,C5489,03/07/2025,04:16:10,6303.34,USD,retrait,Rabat,en ligne,MasterCard,santé,iOS,1,0
+T000788,C1087,02/09/2025,02:03:01,4239.5,MAD,retrait,Marrakech,en ligne,Visa,mode,ATM,8,0
+T000789,C3449,20/08/2025,11:00:58,947.21,USD,paiement en ligne,Rabat,guichet,Visa,alimentaire,Android,5,0
+T000790,C5761,02/07/2025,18:50:18,,EUR,retrait,Casablanca,carte,Visa,alimentaire,Web,1,0
+T000791,C2576,09/07/2025,14:56:06,3559.81,MAD,paiement en ligne,Tanger,en ligne,Visa,alimentaire,Android,1,0
+T000792,C8929,11/08/2025,21:09:10,7218.57,MAD,paiement en ligne,Tanger,application mobile,,alimentaire,iOS,6,0
+T000793,C8769,05/09/2025,08:43:15,5811.31,MAD,virement,Fès,guichet,MasterCard,électronique,Web,7,0
+T000794,C3060,14/09/2025,06:32:39,4941.08,MAD,retrait,Casablanca,application mobile,MasterCard,santé,iOS,6,0
+T000795,C4170,09/08/2025,11:04:53,4895.47,EUR,retrait,Casablanca,guichet,Cash,mode,ATM,8,0
+T000796,C2515,28/07/2025,04:54:16,9664.65,MAD,retrait,Marrakech,en ligne,Visa,santé,ATM,8,0
+T000797,C5031,28/09/2025,23:52:41,7575.13,MAD,virement,,en ligne,MasterCard,mode,Android,9,0
+T000798,C1991,12/08/2025,04:34:03,4994.95,MAD,paiement en ligne,Rabat,carte,Cash,alimentaire,Android,10,0
+T000799,C4127,30/07/2025,11:42:00,4818.26,MAD,paiement en ligne,Marrakech,carte,Cash,voyage,Android,9,0
+T000800,C5442,10/08/2025,12:23:03,313.47,EUR,paiement en ligne,Casablanca,application mobile,,mode,Web,8,0
+T000801,C5894,02/07/2025,01:47:55,9427.97,,retrait,Fès,application mobile,Amex,alimentaire,Web,5,0
+T000802,C5771,28/07/2025,11:26:34,3225.78,EUR,retrait,Marrakech,en ligne,Amex,électronique,Web,6,0
+T000803,C2771,17/08/2025,10:59:48,2596.59,USD,retrait,Rabat,guichet,MasterCard,santé,iOS,7,0
+T000804,C7338,23/09/2025,06:03:01,9994.12,MAD,paiement en ligne,Casablanca,en ligne,Cash,santé,iOS,2,0
+T000805,C6533,06/09/2025,03:10:01,7200.96,,paiement en ligne,Tanger,en ligne,Cash,voyage,Android,7,1
+T000806,C7024,10/09/2025,01:58:50,521.27,MAD,retrait,Casablanca,en ligne,Cash,santé,Android,6,0
+T000807,C4742,20/08/2025,00:17:06,665.76,MAD,virement,Tanger,en ligne,MasterCard,mode,Web,6,0
+T000808,C8140,11/07/2025,11:18:09,303.74,MAD,paiement en ligne,Tanger,carte,Amex,électronique,iOS,9,0
+T000809,C4118,05/08/2025,02:47:31,6016.21,USD,paiement en ligne,Marrakech,en ligne,Visa,santé,iOS,7,0
+T000810,C7446,30/09/2025,23:11:36,762.07,EUR,paiement en ligne,Rabat,en ligne,Amex,électronique,Android,10,0
+T000811,C2628,05/07/2025,05:30:13,,MAD,paiement en ligne,Fès,en ligne,Cash,alimentaire,Web,10,0
+T000812,C2978,19/09/2025,15:17:26,9372.22,EUR,paiement en ligne,Marrakech,carte,,voyage,ATM,9,0
+T000813,C5213,01/09/2025,16:11:40,5483.24,MAD,paiement en ligne,Rabat,carte,Amex,voyage,Web,3,0
+T000814,C5447,27/07/2025,11:57:26,6185.56,EUR,retrait,Tanger,application mobile,Cash,alimentaire,iOS,2,0
+T000815,C6969,10/09/2025,21:11:22,,MAD,paiement en ligne,Casablanca,en ligne,MasterCard,mode,Android,3,0
+T000816,C3379,15/09/2025,02:05:04,686.53,EUR,paiement en ligne,Tanger,en ligne,MasterCard,électronique,Android,8,0
+T000817,C7981,04/07/2025,05:40:27,7387.73,USD,paiement en ligne,Rabat,guichet,MasterCard,alimentaire,ATM,9,0
+T000818,C3638,10/07/2025,06:52:48,1062.77,EUR,virement,Fès,carte,MasterCard,électronique,iOS,9,0
+T000819,C5273,31/08/2025,03:07:37,901.3,EUR,paiement en ligne,Tanger,en ligne,,électronique,ATM,7,0
+T000820,C8455,30/09/2025,07:42:53,3146.67,MAD,paiement en ligne,Casablanca,en ligne,Amex,santé,Web,7,0
+T000821,C5315,03/07/2025,07:32:07,174.03,EUR,paiement en ligne,Tanger,guichet,Amex,alimentaire,Android,10,0
+T000822,C6455,31/08/2025,18:49:00,4368.65,MAD,retrait,Marrakech,en ligne,Cash,mode,Android,7,0
+T000823,C8268,13/07/2025,07:07:32,7091.43,EUR,virement,Rabat,guichet,Visa,santé,ATM,2,0
+T000824,C8796,29/08/2025,21:58:10,8023.42,MAD,paiement en ligne,Casablanca,application mobile,Cash,mode,ATM,6,0
+T000825,C4995,27/08/2025,18:37:35,6062.86,MAD,paiement en ligne,Rabat,carte,Cash,mode,iOS,4,0
+T000826,C4335,09/07/2025,21:50:54,8476.4,MAD,paiement en ligne,Rabat,guichet,,voyage,Web,7,0
+T000827,C2575,01/09/2025,02:21:20,4094.7,MAD,retrait,Rabat,guichet,Amex,voyage,Web,7,0
+T000828,C5299,21/09/2025,23:56:32,,EUR,virement,Fès,application mobile,Cash,électronique,Android,3,0
+T000829,C8346,18/09/2025,14:37:40,5089.41,EUR,paiement en ligne,Tanger,carte,Visa,mode,Android,3,0
+T000830,C4896,03/07/2025,23:07:09,2269.21,USD,paiement en ligne,Fès,carte,Cash,mode,Android,1,0
+T000831,C3787,23/07/2025,08:55:53,9444.25,MAD,retrait,Rabat,application mobile,MasterCard,santé,Android,3,0
+T000832,C1858,23/07/2025,22:47:12,2785.96,USD,retrait,Rabat,en ligne,MasterCard,alimentaire,Android,9,1
+T000833,C4117,11/08/2025,14:18:48,310.7,MAD,paiement en ligne,Tanger,en ligne,MasterCard,électronique,iOS,7,0
+T000834,C2893,14/07/2025,01:32:39,2464.61,MAD,paiement en ligne,Tanger,guichet,Amex,santé,Android,10,0
+T000835,C8813,17/09/2025,09:23:08,3698.54,EUR,paiement en ligne,Marrakech,guichet,Visa,voyage,iOS,10,0
+T000836,C5221,10/09/2025,03:32:43,3545.93,MAD,retrait,Tanger,en ligne,Cash,alimentaire,ATM,9,0
+T000837,C2095,13/09/2025,22:57:11,5270.44,MAD,retrait,Tanger,en ligne,Visa,mode,Android,2,0
+T000838,C1538,19/07/2025,07:53:35,8837.11,MAD,retrait,Marrakech,application mobile,Amex,électronique,Android,4,0
+T000839,C7805,02/07/2025,05:12:57,,MAD,virement,Fès,carte,Cash,santé,Web,1,0
+T000840,C8451,22/09/2025,13:58:57,5231.67,EUR,paiement en ligne,Fès,carte,Cash,voyage,Web,1,0
+T000841,C7104,27/07/2025,10:26:52,3434.38,MAD,paiement en ligne,Rabat,en ligne,Cash,voyage,iOS,3,0
+T000842,C1990,30/08/2025,02:42:29,8226.64,MAD,paiement en ligne,Rabat,guichet,MasterCard,voyage,iOS,3,1
+T000843,C1786,22/09/2025,19:45:33,1618.14,MAD,virement,Tanger,carte,Visa,électronique,iOS,1,0
+T000844,C2583,04/07/2025,20:28:18,,MAD,retrait,Casablanca,carte,,voyage,Web,9,0
+T000845,C7009,01/07/2025,17:27:55,5054.8,EUR,paiement en ligne,Casablanca,carte,Cash,voyage,Android,6,0
+T000846,C7122,01/07/2025,14:27:28,6735.28,USD,paiement en ligne,Tanger,carte,Amex,santé,Android,7,0
+T000847,C7702,15/07/2025,09:51:46,7965.48,EUR,retrait,Marrakech,guichet,Amex,mode,Android,7,0
+T000848,C1775,05/07/2025,13:23:21,5916.77,USD,retrait,Fès,application mobile,Cash,électronique,iOS,10,0
+T000849,C2225,14/09/2025,12:16:44,7749.81,MAD,retrait,Fès,guichet,Cash,voyage,ATM,2,0
+T000850,C8202,25/08/2025,03:21:13,3957.47,EUR,paiement en ligne,Rabat,en ligne,Amex,mode,Android,4,1
+T000851,C8429,29/09/2025,01:11:44,377.03,MAD,virement,Rabat,application mobile,,électronique,ATM,4,0
+T000852,C6805,12/09/2025,06:23:02,,MAD,retrait,Casablanca,en ligne,Visa,voyage,ATM,6,0
+T000853,C1848,27/09/2025,10:06:06,435.29,EUR,retrait,Rabat,guichet,Amex,mode,Web,6,0
+T000854,C1548,22/07/2025,03:05:21,3322.99,MAD,retrait,Marrakech,en ligne,Amex,alimentaire,ATM,8,0
+T000855,C1444,27/07/2025,02:43:28,4980.14,USD,virement,Tanger,en ligne,Cash,électronique,iOS,6,0
+T000856,C6534,17/09/2025,20:04:42,3595.36,EUR,virement,Marrakech,guichet,MasterCard,voyage,Web,3,0
+T000857,C7767,23/07/2025,08:34:21,5627.96,USD,retrait,Tanger,en ligne,Visa,santé,ATM,6,0
+T000858,C6053,06/07/2025,14:46:01,4832.06,MAD,paiement en ligne,Marrakech,guichet,Amex,électronique,ATM,10,0
+T000859,C3096,31/08/2025,12:43:19,6795.53,MAD,paiement en ligne,Fès,application mobile,Visa,alimentaire,ATM,6,0
+T000860,C7058,12/09/2025,17:26:26,6686.27,EUR,virement,,en ligne,MasterCard,alimentaire,iOS,6,0
+T000861,C1473,28/09/2025,17:11:32,3214.74,MAD,retrait,Casablanca,application mobile,Cash,alimentaire,Android,2,0
+T000862,C7625,24/09/2025,07:55:38,3494.83,MAD,paiement en ligne,Marrakech,guichet,Visa,alimentaire,Web,1,0
+T000863,C8135,12/07/2025,20:50:14,5872.22,EUR,paiement en ligne,Tanger,carte,Amex,électronique,ATM,3,0
+T000864,C6746,10/09/2025,08:36:36,5984.5,USD,virement,Fès,guichet,Cash,mode,iOS,1,0
+T000865,C8034,16/09/2025,20:05:37,3181.26,EUR,virement,Marrakech,guichet,,mode,Android,5,0
+T000866,C5689,03/09/2025,09:02:46,3336.66,MAD,virement,Fès,en ligne,Cash,mode,ATM,9,0
+T000867,C4746,14/09/2025,02:18:31,6955.75,MAD,paiement en ligne,Rabat,carte,Amex,mode,Android,5,0
+T000868,C3579,16/09/2025,18:09:48,6491.74,MAD,retrait,Fès,application mobile,Cash,voyage,ATM,7,0
+T000869,C8373,11/08/2025,00:51:13,1393.76,MAD,virement,Casablanca,carte,Cash,alimentaire,Web,9,0
+T000870,C6578,04/07/2025,18:12:42,4438.37,MAD,paiement en ligne,Fès,carte,Cash,voyage,iOS,8,0
+T000871,C2523,11/08/2025,01:16:02,,MAD,paiement en ligne,Fès,carte,Visa,électronique,ATM,7,0
+T000872,C8655,19/07/2025,04:58:06,411.24,MAD,virement,Rabat,guichet,Cash,électronique,Web,8,0
+T000873,C1473,11/07/2025,14:49:51,8558.88,MAD,paiement en ligne,Casablanca,en ligne,Visa,alimentaire,ATM,3,0
+T000874,C5700,12/07/2025,22:13:28,1673.62,MAD,retrait,Fès,carte,MasterCard,voyage,ATM,5,0
+T000875,C2524,03/09/2025,09:23:37,5097.12,MAD,retrait,Rabat,application mobile,MasterCard,électronique,Android,4,0
+T000876,C6314,16/08/2025,02:30:36,4272.15,,retrait,Fès,guichet,Cash,santé,ATM,8,0
+T000877,C4301,19/08/2025,05:39:41,150.79,EUR,paiement en ligne,Tanger,application mobile,Cash,voyage,ATM,5,0
+T000878,C4497,07/09/2025,21:56:14,9158.2,MAD,retrait,Tanger,application mobile,Visa,santé,ATM,10,0
+T000879,C6372,20/08/2025,17:52:10,4576.51,USD,paiement en ligne,Marrakech,en ligne,MasterCard,électronique,ATM,2,0
+T000880,C7048,27/08/2025,02:58:02,9544.97,MAD,virement,Marrakech,carte,Amex,alimentaire,iOS,2,0
+T000881,C4040,08/07/2025,09:02:51,2903.1,MAD,paiement en ligne,Fès,carte,Amex,santé,Android,8,0
+T000882,C8981,17/09/2025,06:14:13,8669.44,MAD,retrait,Tanger,guichet,Cash,alimentaire,ATM,8,0
+T000883,C4987,11/08/2025,04:33:34,9227.78,MAD,retrait,Tanger,carte,MasterCard,mode,iOS,7,0
+T000884,C2283,15/07/2025,20:02:27,5590.48,MAD,paiement en ligne,Rabat,application mobile,Amex,alimentaire,Web,4,0
+T000885,C1051,13/09/2025,14:21:09,2066.64,EUR,paiement en ligne,Tanger,carte,Cash,alimentaire,ATM,1,0
+T000886,C2619,06/09/2025,04:09:24,6868.21,USD,retrait,Casablanca,application mobile,Cash,mode,iOS,4,0
+T000887,C6528,05/07/2025,15:55:04,5512.33,MAD,paiement en ligne,Fès,application mobile,Amex,mode,ATM,5,0
+T000888,C5315,18/07/2025,09:03:10,9448.07,MAD,paiement en ligne,,application mobile,Cash,voyage,iOS,5,0
+T000889,C3702,02/07/2025,01:08:08,4420.76,EUR,paiement en ligne,Marrakech,application mobile,MasterCard,mode,iOS,10,0
+T000890,C4851,25/07/2025,10:11:49,2721.71,MAD,virement,Casablanca,en ligne,Amex,voyage,iOS,9,1
+T000891,C7704,10/07/2025,04:08:34,1425.96,MAD,retrait,Rabat,en ligne,MasterCard,mode,ATM,8,0
+T000892,C5572,04/09/2025,05:34:55,7001.4,EUR,paiement en ligne,Fès,en ligne,MasterCard,mode,Web,1,0
+T000893,C1464,18/08/2025,21:21:26,,MAD,virement,Casablanca,en ligne,MasterCard,mode,iOS,2,0
+T000894,C1392,29/09/2025,17:54:12,332.02,EUR,paiement en ligne,Casablanca,carte,Cash,mode,Android,5,0
+T000895,C4856,07/09/2025,03:15:36,7417.43,MAD,paiement en ligne,Rabat,carte,MasterCard,santé,ATM,7,0
+T000896,C4234,26/08/2025,20:32:55,9272.96,MAD,paiement en ligne,Tanger,guichet,Cash,santé,Web,7,0
+T000897,C7804,16/08/2025,13:39:31,794.08,MAD,paiement en ligne,Rabat,en ligne,MasterCard,électronique,Android,3,0
+T000898,C5663,06/07/2025,20:37:01,1146.19,EUR,paiement en ligne,Fès,carte,Cash,électronique,Web,2,0
+T000899,C7054,07/07/2025,17:47:18,6934.97,MAD,retrait,Tanger,guichet,MasterCard,santé,Web,4,0
+T000900,C5681,26/08/2025,08:12:55,6497.24,EUR,paiement en ligne,Tanger,application mobile,MasterCard,électronique,Android,8,0
+T000901,C3762,01/07/2025,12:30:31,734.83,EUR,retrait,Marrakech,en ligne,MasterCard,électronique,Android,10,0
+T000902,C6258,04/07/2025,12:48:57,8352.51,EUR,paiement en ligne,Fès,guichet,Cash,santé,iOS,10,0
+T000903,C5971,21/07/2025,17:51:30,5258.07,MAD,paiement en ligne,Fès,en ligne,Cash,mode,iOS,6,0
+T000904,C6761,20/09/2025,05:37:00,9076.61,MAD,paiement en ligne,Rabat,guichet,MasterCard,santé,iOS,1,0
+T000905,C2513,12/08/2025,07:39:52,8786.01,MAD,retrait,Rabat,application mobile,,santé,Web,10,0
+T000906,C6132,04/09/2025,05:51:45,8134.45,MAD,retrait,Rabat,guichet,Visa,électronique,Android,2,0
+T000907,C3283,07/08/2025,07:37:42,5183.19,USD,paiement en ligne,Marrakech,guichet,MasterCard,voyage,ATM,3,0
+T000908,C7321,16/07/2025,03:56:58,2554.52,MAD,paiement en ligne,Casablanca,guichet,Cash,mode,ATM,10,0
+T000909,C7388,04/08/2025,00:07:11,,USD,paiement en ligne,Rabat,guichet,Amex,mode,iOS,6,0
+T000910,C5998,09/07/2025,22:20:54,,MAD,virement,,carte,Cash,alimentaire,Android,2,0
+T000911,C8573,09/09/2025,01:06:13,6605.52,MAD,paiement en ligne,Fès,application mobile,Visa,santé,Android,6,0
+T000912,C5300,17/07/2025,21:05:58,1383.07,,retrait,Tanger,carte,Amex,électronique,iOS,1,0
+T000913,C1201,04/08/2025,00:28:11,5136.17,EUR,paiement en ligne,Marrakech,carte,Amex,électronique,Web,4,0
+T000914,C5849,29/09/2025,18:13:33,591.1,MAD,paiement en ligne,,guichet,Amex,mode,Web,10,0
+T000915,C7221,24/08/2025,07:24:47,3030.15,MAD,retrait,Casablanca,en ligne,MasterCard,mode,Web,3,0
+T000916,C1809,12/08/2025,12:26:04,2359.2,EUR,paiement en ligne,Casablanca,carte,,alimentaire,Web,9,0
+T000917,C1836,19/08/2025,06:37:04,,MAD,paiement en ligne,Rabat,application mobile,Visa,alimentaire,Web,6,0
+T000918,C3185,11/09/2025,11:56:50,7878.53,MAD,virement,Tanger,carte,Amex,voyage,ATM,7,0
+T000919,C7753,24/07/2025,10:50:03,620.16,MAD,paiement en ligne,,en ligne,Visa,santé,Web,8,0
+T000920,C5219,28/08/2025,12:22:36,8510.32,MAD,paiement en ligne,Fès,carte,MasterCard,mode,Android,6,0
+T000921,C8811,19/09/2025,09:19:56,8614.64,MAD,paiement en ligne,Marrakech,application mobile,Amex,électronique,iOS,1,0
+T000922,C7983,22/08/2025,12:46:36,3455.58,MAD,paiement en ligne,Casablanca,en ligne,Amex,électronique,ATM,10,1
+T000923,C5438,11/08/2025,19:07:28,6607.09,EUR,retrait,Casablanca,en ligne,Amex,voyage,Web,5,0
+T000924,C6432,14/07/2025,10:32:25,4056.0,MAD,paiement en ligne,Fès ,carte,Visa,électronique,Web,7,0
+T000925,C3648,23/07/2025,08:25:38,1584.2,MAD,virement,Marrakech,guichet,MasterCard,mode,Web,6,0
+T000926,C1723,26/09/2025,03:10:34,5310.19,MAD,retrait,Rabat,carte,Cash,voyage,iOS,7,0
+T000927,C4189,19/08/2025,08:36:30,909.28,MAD,virement,Casablanca,carte,,électronique,Android,4,0
+T000928,C5738,28/07/2025,03:19:09,8790.8,MAD,virement,Fès,guichet,Amex,alimentaire,iOS,9,0
+T000929,C2457,08/08/2025,04:11:39,9246.68,MAD,virement,Marrakech,en ligne,Cash,électronique,Web,3,0
+T000930,C2773,23/08/2025,22:39:44,8225.05,MAD,retrait,Tanger,carte,Visa,alimentaire,ATM,7,0
+T000931,C1119,19/08/2025,02:10:42,5647.15,MAD,paiement en ligne,Fès,guichet,MasterCard,santé,ATM,6,0
+T000932,C6872,03/09/2025,11:40:04,5598.11,USD,paiement en ligne,Fès,application mobile,Cash,voyage,Android,6,0
+T000933,C8195,24/07/2025,20:09:42,9846.84,EUR,retrait,Casablanca,guichet,Visa,mode,iOS,1,0
+T000934,C7619,29/08/2025,22:26:43,2516.62,MAD,paiement en ligne,Tanger,en ligne,Cash,santé,iOS,4,0
+T000935,C4039,10/08/2025,03:48:11,805.69,MAD,retrait,Casablanca,application mobile,MasterCard,voyage,iOS,1,0
+T000936,C5747,25/09/2025,03:13:50,5641.31,MAD,paiement en ligne,Fès,carte,Visa,voyage,Android,6,0
+T000937,C8686,15/07/2025,08:46:31,3321.42,EUR,virement,Fès,carte,Cash,alimentaire,Android,7,0
+T000938,C5730,14/07/2025,13:43:28,3257.27,MAD,paiement en ligne,Tanger,application mobile,Cash,mode,ATM,6,0
+T000939,C3367,12/08/2025,23:54:43,120.5,MAD,virement,Tanger,application mobile,MasterCard,santé,Web,8,0
+T000940,C3708,16/08/2025,04:10:30,5982.58,MAD,paiement en ligne,Tanger,application mobile,Cash,électronique,ATM,4,0
+T000941,C6817,02/09/2025,03:42:32,2677.14,MAD,paiement en ligne,Fès,application mobile,,santé,Web,4,0
+T000942,C4570,07/08/2025,06:56:18,1919.19,MAD,virement,,guichet,MasterCard,voyage,iOS,5,0
+T000943,C7698,23/09/2025,20:45:55,452.3,USD,virement,Fès,en ligne,MasterCard,alimentaire,ATM,3,0
+T000944,C7912,13/08/2025,00:11:58,3675.4,USD,retrait,Casablanca,carte,Amex,alimentaire,ATM,9,0
+T000945,C1286,12/07/2025,09:49:07,8795.74,MAD,virement,Tanger,application mobile,Cash,santé,Web,9,0
+T000946,C6786,11/07/2025,02:06:43,3399.87,MAD,paiement en ligne,Rabat,application mobile,Visa,santé,iOS,5,0
+T000947,C3959,28/09/2025,03:35:01,6806.79,MAD,virement,Rabat,carte,MasterCard,alimentaire,iOS,8,0
+T000948,C5158,13/07/2025,22:29:22,7577.64,MAD,paiement en ligne,,carte,MasterCard,électronique,ATM,1,0
+T000949,C3118,26/09/2025,00:31:58,3314.6,MAD,retrait,Casablanca,carte,Amex,santé,ATM,2,0
+T000950,C3945,26/07/2025,07:31:10,8225.33,MAD,paiement en ligne,Marrakech,en ligne,Cash,santé,Android,3,0
+T000951,C3643,09/07/2025,21:01:22,6934.2,EUR,paiement en ligne,Tanger,en ligne,MasterCard,électronique,iOS,4,0
+T000952,C1403,29/07/2025,14:30:13,5614.46,USD,retrait,,en ligne,Visa,électronique,Android,3,0
+T000953,C7262,26/08/2025,01:56:43,59.88,EUR,retrait,Tanger,application mobile,Cash,voyage,Android,6,0
+T000954,C2144,09/08/2025,11:26:27,399.15,EUR,paiement en ligne,Tanger,application mobile,,électronique,Android,8,0
+T000955,C4006,11/09/2025,23:16:35,9909.12,MAD,virement,Fès,guichet,MasterCard,électronique,iOS,5,0
+T000956,C2544,26/08/2025,09:59:56,7833.73,MAD,retrait,Fès,guichet,Visa,santé,Android,5,0
+T000957,C2284,06/08/2025,12:05:31,9378.77,MAD,paiement en ligne,Marrakech,guichet,MasterCard,santé,Web,1,0
+T000958,C3987,28/08/2025,12:29:44,,MAD,retrait,Casablanca,en ligne,MasterCard,électronique,Android,3,0
+T000959,C8350,28/09/2025,15:30:05,253.41,MAD,paiement en ligne,Casablanca,guichet,Visa,santé,Web,9,0
+T000960,C8553,07/08/2025,04:28:12,7928.88,EUR,paiement en ligne,Tanger,guichet,Cash,alimentaire,Web,9,0
+T000961,C4053,15/07/2025,20:55:56,4538.9,,retrait,Marrakech,carte,Cash,électronique,iOS,2,0
+T000962,C5041,07/08/2025,23:25:51,7906.1,MAD,paiement en ligne,Rabat,application mobile,MasterCard,électronique,Web,1,1
+T000963,C8885,16/09/2025,03:58:39,116.82,MAD,paiement en ligne,Casablanca,en ligne,Visa,santé,ATM,9,0
+T000964,C2878,21/07/2025,19:04:22,2917.58,USD,retrait,Rabat,guichet,,alimentaire,Android,2,0
+T000965,C8557,26/09/2025,19:44:11,7525.67,MAD,paiement en ligne,Fès,application mobile,Cash,voyage,Web,6,0
+T000966,C1846,24/08/2025,17:35:51,7940.56,MAD,virement,Marrakech,application mobile,Amex,électronique,Android,9,0
+T000967,C2806,25/08/2025,08:14:47,6216.16,MAD,retrait,Tanger,application mobile,Amex,voyage,Web,8,0
+T000968,C3706,30/07/2025,11:13:14,3047.5,EUR,paiement en ligne,Fès,carte,MasterCard,mode,Android,6,0
+T000969,C1296,23/09/2025,20:43:35,3138.11,USD,paiement en ligne,rabat,en ligne,MasterCard,santé,iOS,4,0
+T000970,C7525,04/07/2025,03:38:37,9669.3,MAD,paiement en ligne,Tanger,application mobile,Amex,santé,Android,8,0
+T000971,C7843,28/07/2025,19:36:28,4420.16,USD,retrait,Tanger,carte,MasterCard,voyage,Android,7,0
+T000972,C4066,08/08/2025,22:03:55,4498.9,MAD,paiement en ligne,Fès,application mobile,Cash,mode,ATM,9,0
+T000973,C7691,13/08/2025,16:35:07,5545.71,EUR,virement,Rabat,application mobile,Visa,santé,Android,6,1
+T000974,C7180,13/08/2025,08:58:15,4124.55,MAD,paiement en ligne,Casablanca,guichet,Cash,santé,Android,10,0
+T000975,C7411,14/07/2025,13:01:05,5549.08,MAD,retrait,Rabat,en ligne,MasterCard,alimentaire,iOS,8,0
+T000976,C7421,21/07/2025,01:28:41,4351.74,EUR,paiement en ligne,Fès,carte,,voyage,Android,1,0
+T000977,C5587,09/07/2025,22:29:38,8275.81,,paiement en ligne,Rabat,guichet,Visa,électronique,Android,3,0
+T000978,C1886,22/08/2025,08:53:59,9095.06,MAD,paiement en ligne,Marrakech,en ligne,Visa,voyage,iOS,8,0
+T000979,C8387,02/08/2025,01:16:32,9324.5,EUR,retrait,Marrakech,guichet,Cash,voyage,Web,2,0
+T000980,C5869,22/08/2025,19:28:09,5664.75,USD,virement,Rabat,application mobile,Visa,voyage,Android,8,0
+T000981,C8210,24/08/2025,15:43:27,4449.38,MAD,paiement en ligne,Tanger,guichet,MasterCard,voyage,ATM,4,0
+T000982,C8672,03/09/2025,14:03:05,7067.14,EUR,paiement en ligne,Casablanca,guichet,Visa,alimentaire,iOS,3,0
+T000983,C2497,20/08/2025,01:48:40,8391.32,EUR,paiement en ligne,,carte,Visa,électronique,Android,6,0
+T000984,C4217,29/08/2025,18:49:40,5651.67,MAD,paiement en ligne,Tanger,carte,Amex,alimentaire,Android,10,0
+T000985,C2539,24/08/2025,15:43:51,7014.81,EUR,virement,Tanger,guichet,,santé,Web,9,0
+T000986,C1407,30/08/2025,19:38:20,7509.81,MAD,virement,Marrakech,application mobile,MasterCard,mode,ATM,5,0
+T000987,C8731,26/08/2025,19:44:18,6780.12,EUR,virement,Rabat,carte,Amex,voyage,Web,1,0
+T000988,C8386,30/07/2025,05:46:04,7474.03,MAD,paiement en ligne,Marrakech,en ligne,Cash,voyage,Android,9,0
+T000989,C8453,23/07/2025,05:54:24,2126.02,MAD,paiement en ligne,Marrakech,guichet,MasterCard,voyage,iOS,9,0
+T000990,C8069,11/09/2025,22:25:28,5008.83,MAD,retrait,Rabat,application mobile,MasterCard,alimentaire,ATM,7,0
+T000991,C6190,01/08/2025,12:27:45,5903.27,MAD,paiement en ligne,Casablanca,en ligne,Visa,mode,ATM,7,0
+T000992,C5177,20/08/2025,10:38:45,74.66,EUR,retrait,Fès,en ligne,MasterCard,mode,Web,6,0
+T000993,C8931,19/07/2025,06:11:08,8566.83,USD,paiement en ligne,Tanger,carte,MasterCard,alimentaire,Web,1,0
+T000994,C5418,09/08/2025,15:51:17,6119.74,MAD,paiement en ligne,Rabat,guichet,Cash,santé,ATM,2,0
+T000995,C6139,18/08/2025,18:46:30,1334.91,MAD,virement,Marrakech,guichet,Cash,mode,Web,2,0
+T000996,C2693,27/08/2025,00:37:20,8172.75,MAD,paiement en ligne,Marrakech,guichet,Amex,électronique,Web,10,0
+T000997,C6973,18/08/2025,13:18:01,7184.72,MAD,virement,Casablanca,en ligne,MasterCard,électronique,ATM,1,0
+T000998,C7555,03/08/2025,23:20:50,7595.08,MAD,paiement en ligne,Marrakech,guichet,MasterCard,mode,ATM,6,0
+T000999,C6428,27/09/2025,06:26:43,3950.82,EUR,paiement en ligne,Fès,en ligne,Cash,électronique,iOS,4,0
+T001000,C4988,17/08/2025,06:39:31,8549.31,EUR,paiement en ligne,Marrakech,carte,Cash,voyage,Android,1,0
