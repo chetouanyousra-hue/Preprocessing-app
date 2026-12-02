@@ -1,11 +1,38 @@
 // Petits composants et formateurs partagés.
-export const COLORS = {
+import { createContext, useContext } from "react";
+
+// Couleurs utilisées par les graphiques (le SVG ne lit pas toujours les variables CSS) : une palette par thème.
+export const LIGHT = {
   accent: "#0A6B73",
   before: "#8795A0",
   warm: "#C45A14",
   grid: "#D3DBDD",
+  text: "#5A6A71",
+  boxFill: "#E1F0F1",
+  cursor: "#E1F0F1",
+  unknown: "rgba(135,149,160,0.25)",
+  pos: "10,107,115",
+  neg: "196,90,20",
+  onHeat: "#FFFFFF",
   palette: ["#0A6B73", "#C45A14", "#5B5FA8", "#8A9A2B", "#A5271F", "#2D7A4D"],
 };
+export const DARK = {
+  accent: "#4FB8C2",
+  before: "#8FA0AA",
+  warm: "#F08A4B",
+  grid: "#2B3D45",
+  text: "#9AABB2",
+  boxFill: "#143C42",
+  cursor: "#1E323A",
+  unknown: "rgba(143,160,170,0.25)",
+  pos: "79,184,194",
+  neg: "240,138,75",
+  onHeat: "#0B1A1D",
+  palette: ["#4FB8C2", "#F08A4B", "#9A9DE0", "#B9C85A", "#FF8A80", "#6FD39A"],
+};
+export const COLORS = LIGHT;
+export const ThemeContext = createContext(LIGHT);
+export const useColors = () => useContext(ThemeContext);
 
 export function fmt(v, digits = 2) {
   if (v === null || v === undefined) return "—";
@@ -37,6 +64,8 @@ export function Loading({ children = "Chargement…" }) {
 // Lignes « libellé / valeur » résumant une variable selon son type.
 export function statRows(f) {
   const s = f.stats || {};
+  if (f.kind === "identifier" || f.kind === "constant")
+    return [["Valeurs distinctes", fmt(s.n_unique)], ["Exemples", (s.examples || []).join(", ") || "—"], ["Lignes renseignées", fmt(s.count)]];
   if (f.kind === "numeric")
     return [
       ["Moyenne", fmt(s.mean)], ["Médiane", fmt(s.median)], ["Écart-type", fmt(s.std)],

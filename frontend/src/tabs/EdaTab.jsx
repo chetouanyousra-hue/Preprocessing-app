@@ -1,15 +1,25 @@
 import { useEffect, useState } from "react";
 import { api } from "../api.js";
-import { CorrHeatmap, DistChart, RankChart, ScatterView } from "../components/Charts.jsx";
+import { BoxStrip, CorrHeatmap, DistChart, RankChart, ScatterView } from "../components/Charts.jsx";
 import { Loading, Notice, StatList, Tag, fmt, pct, statRows } from "../ui.jsx";
 
 const KIND = { numeric: "Numérique", categorical: "Catégorielle", datetime: "Date", time: "Heure", identifier: "Identifiant", constant: "Constante" };
+const GROUPS = [
+  ["all", "Toutes"],
+  ["numeric", "Numériques"],
+  ["categorical", "Catégorielles"],
+  ["temporal", "Dates et heures"],
+  ["other", "Identifiants et constantes"],
+];
+const groupOf = (k) => (k === "numeric" ? "numeric" : k === "categorical" ? "categorical" : k === "datetime" || k === "time" ? "temporal" : "other");
 
 // Étape 2 : explorer toutes les variables, leurs statistiques, manquants, outliers et corrélations.
 export default function EdaTab({ datasetId, config }) {
   const [eda, setEda] = useState(null);
   const [error, setError] = useState("");
   const [selected, setSelected] = useState(null);
+  const [group, setGroup] = useState("all");
+  const [onlyMissing, setOnlyMissing] = useState(false);
   const [xy, setXy] = useState({ x: "", y: "" });
   const [scatter, setScatter] = useState(null);
 
@@ -42,6 +52,13 @@ export default function EdaTab({ datasetId, config }) {
   const { summary: s } = eda;
   const feature = eda.features.find((f) => f.name === selected);
   const numeric = eda.features.filter((f) => f.kind === "numeric").map((f) => f.name);
+  const rows = eda.features.filter((f) => (group === "all" || groupOf(f.kind) === group) && (!onlyMissing || f.n_missing > 0));
+
+  // Cible de classification : on montre l'équilibre des classes.
+  const target = eda.features.find((f) => f.role === "target");
+  const classes = target && target.distribution.type === "categorical" && target.distribution.items.length >= 2 && target.distribution.items.length <= 20 ? target.distribution.items : null;
+  const total = classes ? classes.reduce((a, c) => a + c.count, 0) : 0;
+  const minority = classes && total ? (Math.min(...classes.map((c) => c.count)) / total) * 100 : null;
 
   return (
     <div className="stack">
@@ -59,8 +76,33 @@ export default function EdaTab({ datasetId, config }) {
         )}
       </section>
 
+      {classes && (
+        <section className="two target-box">
+          <div>
+            <h2>Variable cible : {target.name}</h2>
+            <p className="muted">Répartition des classes à prédire.</p>
+            <div className="chips">
+              {classes.map((c) => <span key={c.label} className="chip"><b>{c.label}</b> {fmt(c.count)} · {pct((c.count / total) * 100)}</span>)}
+            </div>
+            {minority !== null && minority < 10 && (
+              <Notice tone="warn">Classes déséquilibrées : la classe minoritaire ne représente que {pct(minority)}. Le découpage sera stratifié ; évaluez le modèle avec le rappel et le F1-score plutôt qu'avec l'accuracy seule.</Notice>
+            )}
+          </div>
+          <DistChart dist={target.distribution} height={170} />
+        </section>
+      )}
+
       <section>
         <h2>Variables</h2>
+        <div className="filters">
+          <div className="chips" role="group" aria-label="Filtrer par type">
+            {GROUPS.map(([id, label]) => (
+              <button key={id} className={`chip ${group === id ? "on" : ""}`} onClick={() => setGroup(id)} aria-pressed={group === id}>{label}</button>
+            ))}
+          </div>
+          <label><input type="checkbox" checked={onlyMissing} onChange={(e) => setOnlyMissing(e.target.checked)} /> Avec valeurs manquantes seulement</label>
+          <span className="muted">{rows.length} variable(s)</span>
+        </div>
         <div className="split">
           <div className="table-scroll tall">
             <table className="data selectable">
@@ -68,7 +110,7 @@ export default function EdaTab({ datasetId, config }) {
                 <tr><th>Variable</th><th>Type</th><th>Manquants</th><th>Distinctes</th><th>Moyenne</th><th>Médiane</th><th>Écart-type</th><th>Min</th><th>Max</th><th>Outliers</th></tr>
               </thead>
               <tbody>
-                {eda.features.map((f) => (
+                {rows.map((f) => (
                   <tr key={f.name} className={f.name === selected ? "on" : ""} onClick={() => setSelected(f.name)} tabIndex={0}
                       onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && setSelected(f.name)} aria-selected={f.name === selected}>
                     <td className="strong">{f.name}{f.role === "target" && <Tag tone="accent">cible</Tag>}</td>
@@ -83,6 +125,7 @@ export default function EdaTab({ datasetId, config }) {
                     <td className="num">{f.kind === "numeric" && f.stats.n_outliers ? fmt(f.stats.n_outliers) : ""}</td>
                   </tr>
                 ))}
+                {rows.length === 0 && <tr><td colSpan="10" className="muted">Aucune variable ne correspond à ce filtre.</td></tr>}
               </tbody>
             </table>
           </div>
@@ -90,7 +133,18 @@ export default function EdaTab({ datasetId, config }) {
             <div className="detail">
               <h3>{feature.name}</h3>
               <p className="muted">{KIND[feature.kind]} · type pandas {feature.dtype}</p>
-              <DistChart dist={feature.distribution} height={190} />
+              {feature.kind === "identifier" || feature.kind === "constant" ? (
+                <p className="idnote">
+                  {feature.kind === "identifier"
+                    ? `Identifiant : ${fmt(feature.n_unique)} valeurs distinctes sur ${fmt(s.n_rows)} lignes. Il n'y a pas de distribution à étudier, et la variable sera exclue des prédicteurs.`
+                    : "Constante : une seule valeur sur toutes les lignes, donc aucune information pour un modèle."}
+                </p>
+              ) : (
+                <>
+                  <DistChart dist={feature.distribution} height={190} />
+                  {feature.kind === "numeric" && <BoxStrip stats={feature.stats} />}
+                </>
+              )}
               <StatList rows={statRows(feature)} />
             </div>
           )}

@@ -1,9 +1,13 @@
 import { useState } from "react";
 import { api } from "../api.js";
-import { Notice, Tag, fmt } from "../ui.jsx";
+import { DistChart } from "../components/Charts.jsx";
+import { Notice, Tag, fmt, useColors } from "../ui.jsx";
+
+const toItems = (counts) => Object.entries(counts).map(([label, count]) => ({ label, count }));
 
 // Étape 4 : exécuter le pipeline, contrôler le résultat, télécharger les fichiers.
-export default function ExportTab({ datasetId, config, choices, removeDup, result, setResult }) {
+export default function ExportTab({ datasetId, config, choices, removeDup, result, setResult, onPrint, resampling, setResampling }) {
+  const colors = useColors();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
 
@@ -11,7 +15,7 @@ export default function ExportTab({ datasetId, config, choices, removeDup, resul
     setBusy(true);
     setError("");
     try {
-      setResult(await api.apply(datasetId, { choices, remove_duplicates: removeDup }));
+      setResult(await api.apply(datasetId, { choices, remove_duplicates: removeDup, resampling: canResample ? resampling : { method: "none" } }));
     } catch (e) {
       setError(e.message);
     } finally {
@@ -20,6 +24,9 @@ export default function ExportTab({ datasetId, config, choices, removeDup, resul
   }
 
   const s = result?.summary;
+  // SMOTE n'a de sens que pour une classification supervisée.
+  const canResample = config.learning_type === "supervised" && config.problem_type === "classification";
+  const rs = s?.resampling;
   return (
     <div className="stack">
       <section>
@@ -27,6 +34,36 @@ export default function ExportTab({ datasetId, config, choices, removeDup, resul
         <p className="muted">
           Les choix de l'onglet précédent sont exécutés dans l'ordre : opérations sans état → découpage → apprentissage sur le train → transformation du train et du test.
         </p>
+        {canResample && (
+          <fieldset className="resample">
+            <legend>Équilibrage des classes (jeu d'apprentissage uniquement)</legend>
+            <label className="radio">
+              <input type="radio" name="resample" checked={resampling.method === "none"} onChange={() => setResampling({ ...resampling, method: "none" })} /> Aucun
+            </label>
+            <label className="radio">
+              <input type="radio" name="resample" checked={resampling.method === "smote"} onChange={() => setResampling({ ...resampling, method: "smote" })} /> SMOTE
+              <span className="muted"> — crée des exemples synthétiques de la classe minoritaire</span>
+            </label>
+            {resampling.method === "smote" && (
+              <div className="row">
+                <label className="field">
+                  Objectif d'équilibre
+                  <select value={String(resampling.sampling)} onChange={(e) => setResampling({ ...resampling, sampling: e.target.value === "auto" ? "auto" : Number(e.target.value) })}>
+                    <option value="auto">Parité (autant d'exemples dans chaque classe)</option>
+                    <option value="0.5">Ratio 0,5 (2 classes seulement)</option>
+                    <option value="0.75">Ratio 0,75 (2 classes seulement)</option>
+                  </select>
+                </label>
+                <label className="field">
+                  Voisins (k_neighbors)
+                  <input type="number" min="1" max="50" value={resampling.k_neighbors}
+                         onChange={(e) => setResampling({ ...resampling, k_neighbors: Math.max(1, Math.min(50, Number(e.target.value) || 5)) })} />
+                </label>
+              </div>
+            )}
+            <p className="muted">SMOTE ne touche jamais le jeu de test. Graine utilisée : <b>{config.random_state}</b> (modifiable dans « Importation »).</p>
+          </fieldset>
+        )}
         <div className="actions">
           <button className="btn primary" onClick={run} disabled={busy}>{busy ? "Calcul en cours…" : result ? "Recalculer" : "Appliquer et générer les fichiers"}</button>
         </div>
@@ -49,6 +86,25 @@ export default function ExportTab({ datasetId, config, choices, removeDup, resul
             {Object.entries(s.row_operations.rows_dropped_by_feature).filter(([, n]) => n > 0).map(([k, n]) => <Notice key={k} tone="info">{n} ligne(s) supprimée(s) car « {k} » est manquant.</Notice>)}
             {s.warnings.map((w, i) => <Notice key={i} tone="warn">{w}</Notice>)}
           </section>
+          {rs && rs.method === "smote" && (
+            <section>
+              <h2>Équilibrage des classes (SMOTE)</h2>
+              <Notice tone="ok">
+                SMOTE a ajouté <strong>{fmt(rs.n_synthetic)}</strong> ligne(s) synthétique(s) au train ({fmt(rs.n_before)} → {fmt(rs.n_after)} lignes).
+                Le test reste inchangé. Paramètres : k_neighbors = {rs.k_neighbors}, {rs.sampling === "auto" ? "parité" : `ratio ${rs.sampling}`}, random_state = {rs.random_state}.
+              </Notice>
+              <div className="ba-grid">
+                <div className="ba-side before">
+                  <span className="ba-label">Train avant SMOTE</span>
+                  <DistChart dist={{ type: "categorical", items: toItems(rs.classes_before) }} color={colors.before} height={150} />
+                </div>
+                <div className="ba-side after">
+                  <span className="ba-label">Train après SMOTE</span>
+                  <DistChart dist={{ type: "categorical", items: toItems(rs.classes_after) }} color={colors.accent} height={150} />
+                </div>
+              </div>
+            </section>
+          )}
 
           <section>
             <h2>Téléchargements</h2>
@@ -58,6 +114,7 @@ export default function ExportTab({ datasetId, config, choices, removeDup, resul
               {result.has_test && <a className="btn" href={api.downloadUrl(datasetId, "dataset", "?part=all")}>Train + test (CSV, colonne « split »)</a>}
               <a className="btn" href={api.downloadUrl(datasetId, "report")}>Rapport Excel par feature</a>
               <a className="btn" href={api.downloadUrl(datasetId, "pipeline")}>Préprocesseur ajusté (.joblib)</a>
+              <button className="btn" onClick={onPrint}>Imprimer / enregistrer en PDF</button>
             </div>
           </section>
 

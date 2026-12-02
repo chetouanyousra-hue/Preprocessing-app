@@ -11,6 +11,7 @@ export default function ImportTab({ dataset, config, onUploaded, onConfigured })
   const [learning, setLearning] = useState(config?.learning_type ?? "supervised");
   const [target, setTarget] = useState(config?.target ?? "");
   const [testSize, setTestSize] = useState(config?.test_size ?? 0.2);
+  const [seed, setSeed] = useState(String(config?.random_state ?? 42));
 
   async function pickFile(e) {
     const file = e.target.files?.[0];
@@ -35,9 +36,14 @@ export default function ImportTab({ dataset, config, onUploaded, onConfigured })
       setError("Choisissez la variable cible, ou passez en apprentissage non supervisé.");
       return;
     }
+    const randomState = Number(seed);
+    if (!Number.isInteger(randomState) || randomState < 0 || randomState > 4294967295) {
+      setError("La graine aléatoire doit être un entier entre 0 et 4 294 967 295.");
+      return;
+    }
     setBusy(true);
     try {
-      const cfg = { learning_type: learning, target: learning === "supervised" ? target : null, test_size: testSize, random_state: 42 };
+      const cfg = { learning_type: learning, target: learning === "supervised" ? target : null, test_size: testSize, random_state: randomState };
       const res = await api.setConfig(dataset.dataset_id, cfg);
       onConfigured({ ...cfg, problem_type: res.problem_type });
     } catch (err) {
@@ -119,6 +125,14 @@ export default function ImportTab({ dataset, config, onUploaded, onConfigured })
                 <label className="field">
                   Part du jeu de test : {Math.round(testSize * 100)} %
                   <input type="range" min="0.1" max="0.4" step="0.05" value={testSize} onChange={(e) => setTestSize(Number(e.target.value))} />
+                </label>
+                <label className="field">
+                  Graine aléatoire (random_state)
+                  <span className="seed-row">
+                    <input type="number" min="0" max="4294967295" step="1" value={seed} onChange={(e) => setSeed(e.target.value)} />
+                    <button type="button" className="btn" onClick={() => setSeed(String(Math.floor(Math.random() * 1000000)))}>Aléatoire</button>
+                  </span>
+                  <small>Même graine = même découpage train / test et mêmes lignes SMOTE : résultats reproductibles.</small>
                 </label>
               </div>
             )}
