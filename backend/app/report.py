@@ -35,6 +35,12 @@ def _learned(d: dict[str, Any]) -> str:
         return f"{v:.6g}" if isinstance(v, float) else str(v)
     return "; ".join(f"{k} = {f(v)}" for k, v in d.items())
 
+def _resampling_text(info: dict[str, Any]) -> str:
+    if info.get("method") != "smote":
+        return "Aucun"
+    sampling = "parité (auto)" if info["sampling"] == "auto" else f"ratio minoritaire / majoritaire = {info['sampling']:g}"
+    return (f"SMOTE : {info['n_synthetic']} ligne(s) synthétique(s) ajoutée(s) au train ({info['n_before']} → {info['n_after']} lignes) ; "
+            f"{sampling} ; k_neighbors = {info['k_neighbors']} ; random_state = {info['random_state']}")
 
 def _fmt_stat(v):
     return round(v, 4) if isinstance(v, float) else v
@@ -97,6 +103,9 @@ def build_report(filename: str, n_rows: int, recs: dict[str, Any], result: dict[
         ("Taille du test", f"{cfg.test_size:.0%}" if cfg.supervised else "—"),
         ("Graine aléatoire (random_state)", cfg.random_state),
         ("Prévention du data leakage", summary["leakage_note"]),
+        ("Rééchantillonnage du train", _resampling_text(summary["resampling"])),
+        ("Répartition des classes du train : avant", _learned(summary["resampling"].get("classes_before", {})) or "—"),
+        ("Répartition des classes du train : après", _learned(summary["resampling"].get("classes_after", {})) or "—"),
         ("Valeurs manquantes restantes", summary["nan_remaining"]),
         ("Avertissements", " | ".join(summary["warnings"]) or "Aucun"),
     ]
