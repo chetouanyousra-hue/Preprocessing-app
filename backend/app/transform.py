@@ -331,11 +331,130 @@ def split_rows(w: pd.DataFrame, cfg: Config) -> tuple[pd.DataFrame, pd.DataFrame
         stratified = False
     return train.reset_index(drop=True), test.reset_index(drop=True), stratified
 
+# --------------------------------------------------------------------------- #
+# Rééchantillonnage (SMOTE) : uniquement sur le TRAIN, après les transformations
+# --------------------------------------------------------------------------- #
+INTEGER_SUFFIXES = ("_year", "_month", "_day", "_dayofweek", "_hour")   # composantes de dates entières (pas hour_sin / hour_cos)
 
+
+def _counts(y: pd.Series) -> dict[str, int]:
+    return {str(k): int(v) for k, v in y.value_counts().sort_index().items()}
+
+
+def apply_resampling(train_out: pd.DataFrame, cfg: Config, applied: dict[str, dict[str, Any]],
+                     resampling: dict[str, Any]) -> tuple[pd.DataFrame, dict[str, Any], list[str]]:
+    """SMOTE : crée des exemples synthétiques de la classe minoritaire à partir de ses voisins les plus proches.
+
+    Règles de sécurité :
+    - jamais sur le test (seul le train est modifié) ;
+    - classification supervisée uniquement ; aucune valeur manquante, que des colonnes numériques ;
+    - `k_neighbors` est réduit automatiquement si la classe minoritaire est trop petite ;
+    - les lignes synthétiques sont « réparées » : une seule modalité à 1 par groupe one-hot, codes ordinaux et composantes
+      de dates arrondis, pour éviter des valeurs impossibles (ex. 0,4 de « Visa » et 0,6 de « Cash »).
+    """
+    method = resampling.get("method", "none")
+    if method == "none":
+        return train_out, {"method": "none"}, []
+    if method != "smote":
+        raise ValueError(f"Méthode de rééchantillonnage inconnue : {method}")
+    if not cfg.supervised:
+        raise ValueError("SMOTE nécessite une variable cible (apprentissage supervisé).")
+    y = train_out[cfg.target]
+    if infer_problem_type(y) != "classification":
+        raise ValueError("SMOTE est réservé aux problèmes de classification (la cible choisie est continue).")
+    X = train_out.drop(columns=[cfg.target])
+    if X.shape[1] == 0:
+        raise ValueError("SMOTE impossible : il ne reste aucune variable explicative.")
+    n_nan = int(X.isna().sum().sum())
+    if n_nan:
+        raise ValueError(f"SMOTE impossible : {n_nan} valeur(s) manquante(s) subsistent. Choisissez une imputation pour les variables concernées.")
+    non_numeric = [c for c in X.columns if not pd.api.types.is_numeric_dtype(X[c])]
+    if non_numeric:
+        raise ValueError("SMOTE impossible : colonnes non numériques (" + ", ".join(non_numeric[:6]) + "). Encodez-les (one-hot, ordinal...) ou supprimez-les.")
+
+    counts = y.value_counts()
+    if len(counts) < 2:
+        raise ValueError("SMOTE impossible : la cible ne contient qu'une seule classe.")
+    n_min, n_max = int(counts.min()), int(counts.max())
+    if n_min < 2:
+        raise ValueError(f"SMOTE impossible : la classe minoritaire n'a que {n_min} exemple(s) dans le train (minimum 2).")
+
+    warnings: list[str] = []
+    k_asked = int(resampling.get("k_neighbors", 5))
+    k = max(1, min(k_asked, n_min - 1))
+    if k != k_asked:
+        warnings.append(f"k_neighbors réduit de {k_asked} à {k} : la classe minoritaire n'a que {n_min} exemples dans le train.")
+
+    sampling = resampling.get("sampling", "auto")
+    if sampling == "auto":
+        strategy: Any = "auto"
+        target_ratio = None
+    else:
+        ratio = float(sampling)
+        if len(counts) > 2:
+            raise ValueError("Un ratio chiffré n'est possible qu'avec 2 classes : choisissez « auto » (parité) pour une cible multiclasse.")
+        if not 0 < ratio <= 1:
+            raise ValueError("Le ratio doit être compris entre 0 et 1 (classe minoritaire / classe majoritaire).")
+        current = n_min / n_max
+        if ratio <= current + 1e-9:
+            raise ValueError(f"Le ratio demandé ({ratio:g}) est déjà atteint (ratio actuel : {current:.3f}) : SMOTE n'ajoute que des lignes.")
+        strategy, target_ratio = ratio, ratio
+
+    try:
+        from imblearn.over_sampling import SMOTE
+    except ImportError as e:
+        raise ValueError("La bibliothèque imbalanced-learn est absente : python -m pip install imbalanced-learn") from e
+
+    std = X.std(ddof=0)
+    std = std[std > 0]
+    if len(std) > 1 and std.max() / std.min() > 10:
+        warnings.append(f"Échelles très différentes entre colonnes (écart-type de {std.min():.2g} à {std.max():.2g}) : SMOTE utilise des distances, "
+                        "les colonnes à grande échelle dominent le choix des voisins. Standardisez les variables numériques.")
+
+    sampler = SMOTE(sampling_strategy=strategy, k_neighbors=k, random_state=cfg.random_state)
+    Xr, yr = sampler.fit_resample(X, y)
+    Xr = pd.DataFrame(np.asarray(Xr, dtype=float), columns=X.columns)
+    n_orig = len(X)
+    syn = Xr.index[n_orig:]                                   # SMOTE ajoute les lignes synthétiques APRÈS les originales
+
+    # réparation des colonnes « discrètes » sur les lignes synthétiques uniquement
+    for feat, a in applied.items():
+        cols = [c for c in a.get("output_columns", []) if c in Xr.columns]
+        transform = a.get("choice", {}).get("transform")
+        if not cols or a.get("kind") == "target":
+            continue
+        if transform == "onehot" and len(cols) > 1:
+            block = Xr.loc[syn, cols].to_numpy()
+            fixed = np.zeros_like(block)
+            fixed[np.arange(len(block)), block.argmax(axis=1)] = 1.0
+            Xr.loc[syn, cols] = fixed
+        elif transform == "ordinal":
+            Xr.loc[syn, cols] = Xr.loc[syn, cols].round()
+        elif transform == "extract_components":
+            for c in cols:
+                if c.endswith(INTEGER_SUFFIXES):
+                    Xr[c] = Xr[c].astype(float)
+                    Xr.loc[syn, c] = Xr.loc[syn, c].round()
+
+    out = Xr.copy()
+    out[cfg.target] = pd.Series(yr).reset_index(drop=True).to_numpy()
+    info = {
+        "method": "smote",
+        "k_neighbors": k,
+        "sampling": "auto" if target_ratio is None else target_ratio,
+        "random_state": cfg.random_state,
+        "n_before": int(n_orig),
+        "n_after": int(len(out)),
+        "n_synthetic": int(len(out) - n_orig),
+        "classes_before": _counts(y),
+        "classes_after": _counts(out[cfg.target]),
+    }
+    return out, info, warnings
 # --------------------------------------------------------------------------- #
 # Exécution complète
 # --------------------------------------------------------------------------- #
-def run_pipeline(df: pd.DataFrame, cfg: Config, kinds: dict[str, str], choices: dict[str, dict[str, Any]]) -> dict[str, Any]:
+def run_pipeline(df: pd.DataFrame, cfg: Config, kinds: dict[str, str], choices: dict[str, dict[str, Any]],
+                 resampling: dict[str, Any] | None = None) -> dict[str, Any]:
     norm = {c: normalize_choice(kinds[c], choices.get(c)) for c in df.columns if not (cfg.supervised and c == cfg.target)}
     w, rowlog = prepare_rows(df, cfg, norm)
     train, test, stratified = split_rows(w, cfg)
@@ -369,9 +488,15 @@ def run_pipeline(df: pd.DataFrame, cfg: Config, kinds: dict[str, str], choices: 
     train_out = pd.concat(parts_train, axis=1) if parts_train else pd.DataFrame(index=train.index)
     test_out = (pd.concat(parts_test, axis=1) if parts_test else pd.DataFrame(index=test.index)) if test is not None else None
 
+    n_train_before = int(len(train_out))
+    resampling_info: dict[str, Any] = {"method": "none"}
+    extra_warnings: list[str] = []
+    if resampling and resampling.get("method", "none") != "none":
+        train_out, resampling_info, extra_warnings = apply_resampling(train_out, cfg, applied, resampling)
+
     nan_left = int(train_out.isna().sum().sum()) + (int(test_out.isna().sum().sum()) if test_out is not None else 0)
     non_numeric = [c for c in train_out.columns if not pd.api.types.is_numeric_dtype(train_out[c]) and c != cfg.target]
-    warnings = []
+    warnings = list(extra_warnings)
     if nan_left:
         warnings.append(f"{nan_left} valeur(s) manquante(s) subsistent : la plupart des modèles scikit-learn refuseront ces données.")
     if non_numeric:
@@ -384,10 +509,13 @@ def run_pipeline(df: pd.DataFrame, cfg: Config, kinds: dict[str, str], choices: 
         "train_shape": list(train_out.shape),
         "test_shape": list(test_out.shape) if test_out is not None else None,
         "stratified": stratified,
+        "n_train_before_resampling": n_train_before,
+        "resampling": resampling_info,
         "split": "supervised" if cfg.supervised else "none",
         "leakage_note": (
             "Découpage train/test effectué avant tout calcul ; tous les paramètres (médiane, moyenne, bornes IQR, catégories, échelles) "
             "sont appris sur le train uniquement puis appliqués au test."
+            + (" Le rééchantillonnage (SMOTE) n'est appliqué qu'au train : le test garde sa distribution réelle." if resampling_info["method"] == "smote" else "")
             if cfg.supervised else
             "Apprentissage non supervisé : pas de partition ; les transformateurs sont ajustés sur l'ensemble du dataset."
         ),

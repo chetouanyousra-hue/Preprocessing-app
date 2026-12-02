@@ -14,6 +14,15 @@ from .analysis import KIND_LABELS, LABELS
 FIELD_ORDER = ("normalize", "impute", "outliers", "transform")
 
 
+def _role(r: dict[str, Any], app: dict[str, Any]) -> str:
+    """Rôle affiché : une colonne supprimée n'est plus une « variable explicative »."""
+    if r["role"] == "target":
+        return "Cible"
+    if app["choice"].get("action") == "drop":
+        return {"identifier": "Identifiant (exclu)", "constant": "Constante (exclue)"}.get(r["kind"], "Variable explicative (supprimée)")
+    return "Variable explicative"
+
+
 def describe_choice(choice: dict[str, str]) -> str:
     if choice.get("action") == "drop":
         return "Supprimer la colonne"
@@ -42,7 +51,7 @@ def build_report(filename: str, n_rows: int, recs: dict[str, Any], result: dict[
         same = app["choice"] == r["recommendation"] if r["role"] == "feature" else None
         rows.append({
             "Feature": name,
-            "Rôle": "Cible" if r["role"] == "target" else "Variable explicative",
+            "Rôle": _role(r, app),
             "Type détecté": KIND_LABELS.get(r["kind"], r["kind"]),
             "Type pandas": r["dtype"],
             "Valeurs renseignées": n_rows - r["n_missing"],
@@ -106,23 +115,45 @@ def build_report(filename: str, n_rows: int, recs: dict[str, Any], result: dict[
     return buf.getvalue()
 
 
+WRAP_WIDTHS = {
+    "Valeur": 80,
+    "Anomalies détectées": 60,
+    "Justification statistique": 80,
+    "Transformation réellement appliquée": 55,
+    "Paramètres appris (sur le train)": 55,
+    "Colonnes produites": 50,
+}
+LINE_HEIGHT = 13.5
+MAX_ROW_HEIGHT = 160
+
+
+def _lines(text: Any, width: float) -> int:
+    """Nombre de lignes occupées par un texte dans une colonne de cette largeur."""
+    if text is None:
+        return 1
+    chars = max(int(width * 1.05), 8)
+    return sum(max(1, -(-len(part) // chars)) for part in str(text).split("\n"))
+
+
 def _style(ws, wrap_cols: tuple[str, ...]) -> None:
     head_fill = PatternFill("solid", fgColor="15424A")
     headers = [c.value for c in ws[1]]
+    widths: dict[int, float] = {}
     for c in ws[1]:
         c.font = Font(bold=True, color="FFFFFF")
         c.fill = head_fill
         c.alignment = Alignment(vertical="center", wrap_text=True)
     for i, h in enumerate(headers, start=1):
         letter = get_column_letter(i)
-        longest = max((len(str(c.value)) for c in ws[letter] if c.value is not None), default=10)
-        wide = h in wrap_cols
-        ws.column_dimensions[letter].width = min(max(12, longest + 2), 70 if wide else 28)
-        if wide:
-            for c in ws[letter][1:]:
-                c.alignment = Alignment(wrap_text=True, vertical="top")
+        longest = max((len(str(c.value)) for c in ws[letter][1:] if c.value is not None), default=10)
+        wrap = h in wrap_cols
+        width = WRAP_WIDTHS.get(h, 40) if wrap else min(max(12, len(str(h or "")) + 2, min(longest + 2, 28)), 28)
+        ws.column_dimensions[letter].width = width
+        widths[i] = width
+        for c in ws[letter][1:]:
+            c.alignment = Alignment(wrap_text=wrap, vertical="top")
+    ws.row_dimensions[1].height = 32
     for row in ws.iter_rows(min_row=2):
-        for c in row:
-            if c.alignment is None or not c.alignment.wrap_text:
-                c.alignment = Alignment(vertical="top")
+        n = max((_lines(c.value, widths[c.column]) for c in row if c.alignment.wrap_text), default=1)
+        ws.row_dimensions[row[0].row].height = min(max(15, n * LINE_HEIGHT + 3), MAX_ROW_HEIGHT)
     ws.auto_filter.ref = ws.dimensions

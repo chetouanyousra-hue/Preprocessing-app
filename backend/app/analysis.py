@@ -235,6 +235,10 @@ def datetime_stats(s: pd.Series, kind: str) -> dict[str, Any]:
 
 
 def feature_stats(s: pd.Series, kind: str) -> dict[str, Any]:
+    if kind in ("identifier", "constant"):
+        # Pour un identifiant, « modalités rares » ou « valeur la plus fréquente » n'ont pas de sens : on résume l'essentiel.
+        nn = s.dropna()
+        return {"count": int(len(nn)), "n_unique": int(nn.nunique()), "examples": [str(v) for v in nn.drop_duplicates().head(3)]}
     if kind == "numeric":
         return numeric_stats(s)
     if kind in ("datetime", "time"):
@@ -242,12 +246,21 @@ def feature_stats(s: pd.Series, kind: str) -> dict[str, Any]:
     return categorical_stats(s)
 
 
-def distribution(s: pd.Series, kind: str, bins: int = 20) -> dict[str, Any]:
-    """Données prêtes à tracer : histogramme (numérique) ou barres (autres)."""
+def distribution(s: pd.Series, kind: str, bins: int = 20, as_categories: bool = False) -> dict[str, Any]:
+    """Données prêtes à tracer : histogramme (numérique) ou barres (autres).
+
+    - identifiant / constante : rien à tracer (type « none ») ;
+    - numérique entier avec peu de valeurs (ex. score de 1 à 10) ou cible de classification : une barre par valeur exacte.
+    """
+    if kind in ("identifier", "constant"):
+        return {"type": "none", "items": []}
     if kind == "numeric":
         x = pd.to_numeric(s, errors="coerce").dropna().astype(float)
         if x.empty:
             return {"type": "numeric", "items": []}
+        if as_categories or (x.nunique() <= 12 and np.allclose(x, np.round(x))):
+            vc = x.value_counts().sort_index()
+            return {"type": "categorical", "items": [{"label": f"{k:g}", "count": int(v)} for k, v in vc.items()]}
         counts, edges = np.histogram(x, bins=min(bins, max(int(x.nunique()), 1)))
         items = [
             {"label": f"{edges[i]:.3g} – {edges[i + 1]:.3g}", "count": int(c), "lo": float(edges[i]), "hi": float(edges[i + 1])}
@@ -323,7 +336,7 @@ def run_eda(df: pd.DataFrame, target: str | None = None) -> dict[str, Any]:
             "pct_missing": n_miss / len(df) * 100 if len(df) else 0.0,
             "n_unique": int(s.nunique()),
             "stats": st,
-            "distribution": distribution(s, k),
+            "distribution": distribution(s, k, as_categories=(c == target and infer_problem_type(s) == "classification")),
         })
         missing.append({"feature": c, "pct": n_miss / len(df) * 100 if len(df) else 0.0, "n": n_miss})
         if k == "numeric":
@@ -507,6 +520,97 @@ def recommend_target(df: pd.DataFrame, target: str) -> dict[str, Any]:
     }
 
 
+# --------------------------------------------------------------------------- #
+# Fuite de cible et colonnes redondantes
+# --------------------------------------------------------------------------- #
+MAX_GROUPS = 20          # au-delà, « retrouver la cible » devient trivial (un groupe par ligne)
+
+
+def _drop_choice() -> dict[str, str]:
+    return {"action": "drop", "normalize": "none", "impute": "none", "outliers": "none", "transform": "none"}
+
+
+def detect_target_leakage(df: pd.DataFrame, kinds: dict[str, str], target: str) -> dict[str, str]:
+    """Variables qui permettent, à elles seules, de retrouver (presque) parfaitement la cible.
+
+    Classification : on prédit la cible par la classe majoritaire de chaque valeur de la variable. Si l'erreur est
+    <= 1 % ET au moins 5 fois plus faible que celle du « toujours la classe majoritaire », la variable est suspecte
+    (exemple : `alive` = « yes » / « no » pour la cible `survived`).
+    Régression : corrélation |r| >= 0,99 (variable numérique) ou rapport de corrélation >= 0,99 (variable catégorielle).
+    """
+    y = df[target]
+    problem = infer_problem_type(y)
+    n = int(y.notna().sum())
+    out: dict[str, str] = {}
+    for c in df.columns:
+        if c == target or kinds[c] in ("identifier", "constant", "datetime", "time"):
+            continue
+        s = df[c]
+        d = pd.DataFrame({"f": s, "y": y}).dropna()
+        if len(d) < 20 or d["f"].nunique() < 2:
+            continue
+        nu = d["f"].nunique()
+        if problem == "classification":
+            if nu > MAX_GROUPS or nu > len(d) / 10:
+                continue
+            best = pd.crosstab(d["f"], d["y"]).max(axis=1).sum()
+            base = d["y"].value_counts().iloc[0]
+            err, base_err = 1 - best / len(d), 1 - base / len(d)
+            if base_err > 0 and err <= 0.01 and err <= 0.2 * base_err:
+                out[c] = (f"« {c} » permet à elle seule de retrouver la cible « {target} » dans {100 * (1 - err):.1f} % des cas "
+                          f"(en prédisant toujours la classe majoritaire : {100 * (1 - base_err):.1f} %).")
+        else:
+            if kinds[c] == "numeric" and pd.api.types.is_numeric_dtype(s):
+                r = pd.to_numeric(d["f"], errors="coerce").corr(pd.to_numeric(d["y"], errors="coerce"))
+                if pd.notna(r) and abs(r) >= 0.99:
+                    out[c] = f"« {c} » est presque une copie de la cible « {target} » (corrélation r = {r:.3f})."
+            elif nu <= MAX_GROUPS and nu <= len(d) / 10:
+                yy = pd.to_numeric(d["y"], errors="coerce")
+                total = ((yy - yy.mean()) ** 2).sum()
+                between = yy.groupby(d["f"]).apply(lambda g: len(g) * (g.mean() - yy.mean()) ** 2).sum()
+                if total > 0 and between / total >= 0.99:
+                    out[c] = f"« {c} » détermine presque exactement la cible « {target} » (rapport de corrélation = {between / total:.3f})."
+    return out
+
+
+def detect_redundancy(df: pd.DataFrame, kinds: dict[str, str], exclude: set[str]) -> tuple[dict[str, tuple[str, str]], dict[str, list[str]]]:
+    """Colonnes redondantes entre elles (variables catégorielles ou numériques à peu de valeurs).
+
+    - copie 1:1 (« class » et « pclass ») : une des deux est à supprimer ; on garde la numérique, sinon la première ;
+    - dépendance fonctionnelle (« who » détermine « adult_male ») : simple information, aucune suppression forcée.
+    Retourne (colonnes à supprimer -> (colonne gardée, raison), notes d'information par colonne).
+    """
+    n = len(df)
+    cols = [c for c in df.columns if c not in exclude and kinds[c] in ("categorical", "numeric")
+            and 2 <= df[c].nunique() <= 50 and df[c].nunique() <= max(n / 5, 2)][:40]
+    drops: dict[str, tuple[str, str]] = {}
+    notes: dict[str, list[str]] = {}
+    for i, a in enumerate(cols):
+        for b in cols[i + 1:]:
+            if a in drops or b in drops:
+                continue
+            d = df[[a, b]].dropna()
+            if len(d) < 20:
+                continue
+            na, nb, npair = d[a].nunique(), d[b].nunique(), len(d.drop_duplicates())
+            if na < 2 or nb < 2:
+                continue
+            if npair == na == nb:
+                drop, keep = (a, b) if (kinds[a] == "categorical" and kinds[b] == "numeric") else (b, a)
+                drops[drop] = (keep, f"« {drop} » est une copie de « {keep} » : chaque valeur de l'une correspond à une seule valeur de l'autre.")
+            elif npair == na and na > nb:
+                notes.setdefault(b, []).append(f"Entièrement déterminée par « {a} » ({na} valeurs → {nb} valeurs) : information redondante.")
+            elif npair == nb and nb > na:
+                notes.setdefault(a, []).append(f"Entièrement déterminée par « {b} » ({nb} valeurs → {na} valeurs) : information redondante.")
+    return drops, notes
+
+
+def _force_drop(entry: dict[str, Any], anomaly: dict[str, str], reason: str) -> None:
+    entry["anomalies"].insert(0, anomaly)
+    entry["recommendation"] = _drop_choice()
+    entry["justification"] = [reason]
+
+
 def run_recommendations(df: pd.DataFrame, target: str | None = None) -> dict[str, Any]:
     kinds = kinds_of(df)
     feats = []
@@ -514,6 +618,25 @@ def run_recommendations(df: pd.DataFrame, target: str | None = None) -> dict[str
         feats.append(recommend_target(df, c) if c == target else recommend_feature(df, c, kinds[c]))
     summary = dataset_summary(df, kinds)
     global_anoms = []
+
+    leaks = detect_target_leakage(df, kinds, target) if target else {}
+    redundant, dep_notes = detect_redundancy(df, kinds, exclude=({target} if target else set()) | set(leaks))
+    for entry in feats:
+        name = entry["feature"]
+        if entry["role"] != "feature":
+            continue
+        if name in leaks:
+            _force_drop(entry, _a("target_leakage", "critical", "Fuite de cible probable : " + leaks[name]),
+                        "Suppression : cette variable permet de retrouver la cible. Un modèle apprendrait la réponse au lieu de la prédire. "
+                        "Si elle n'est pas connue au moment de la prédiction, elle ne doit pas être utilisée.")
+            global_anoms.append(_a("target_leakage", "critical", "Fuite de cible probable : " + leaks[name]))
+        elif name in redundant:
+            keep, reason = redundant[name]
+            _force_drop(entry, _a("redundant", "warning", "Colonne redondante : " + reason),
+                        f"Suppression : « {name} » n'apporte aucune information de plus que « {keep} » ; la garder double le poids de cette information.")
+            global_anoms.append(_a("redundant", "warning", "Colonne redondante : " + reason))
+        for note in dep_notes.get(name, []):
+            entry["anomalies"].append(_a("dependency", "info", note))
     if summary["n_duplicates"]:
         global_anoms.append(_a("duplicates", "warning", f"{summary['n_duplicates']} ligne(s) entièrement dupliquée(s)."))
     for p in correlations(df, kinds, target)["high_pairs"]:

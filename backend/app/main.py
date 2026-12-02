@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import io
 import uuid
-from typing import Any, Literal
+from typing import Any, Literal, Union
 
 import joblib
 import pandas as pd
@@ -41,7 +41,7 @@ class ConfigIn(BaseModel):
     learning_type: Literal["supervised", "unsupervised"] = "supervised"
     target: str | None = None
     test_size: float = Field(0.2, ge=0.05, le=0.5)
-    random_state: int = 42
+    random_state: int = Field(42, ge=0, le=2**32 - 1)      # graine : même graine = même découpage et mêmes lignes SMOTE
 
 
 class ChoiceIn(BaseModel):
@@ -57,9 +57,16 @@ class PreviewIn(BaseModel):
     choice: ChoiceIn
 
 
+class ResamplingIn(BaseModel):
+    method: Literal["none", "smote"] = "none"
+    sampling: Union[Literal["auto"], float] = "auto"        # « auto » = parité ; un nombre = ratio minoritaire / majoritaire (2 classes)
+    k_neighbors: int = Field(5, ge=1, le=50)
+
+
 class ApplyIn(BaseModel):
     choices: dict[str, ChoiceIn] = {}
     remove_duplicates: bool = False
+    resampling: ResamplingIn = ResamplingIn()
 
 
 # --------------------------------------------------------------------------- #
@@ -206,7 +213,8 @@ def apply(dataset_id: str, body: ApplyIn) -> dict[str, Any]:
     cfg.remove_duplicates = body.remove_duplicates
     df = entry["df"]
     try:
-        result = run_pipeline(df, cfg, entry["kinds"], {k: v.model_dump() for k, v in body.choices.items()})
+         result = run_pipeline(df, cfg, entry["kinds"], {k: v.model_dump() for k, v in body.choices.items()},
+                              resampling=body.resampling.model_dump())
     except ValueError as e:
         raise HTTPException(422, str(e)) from e
     entry["result"] = result
