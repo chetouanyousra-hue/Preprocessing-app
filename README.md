@@ -103,3 +103,12 @@ Ils couvrent le moteur de transformation (y compris l'absence de fuite) et l'API
 - Fichiers limités à 50 Mo ; le nuage de points est limité à 800 points tirés au hasard.
 - Pas d'authentification ; ne pas exposer l'API sur Internet telle quelle.
 - Les recommandations sont des **règles statistiques simples**, pas un avis métier : elles sont à valider avec le contexte des données.
+
+## Historique des versions
+
+- **1.5** : graine aléatoire (`random_state`) réglable à l'importation ; équilibrage des classes par **SMOTE** (onglet Export), appliqué au train uniquement, avec garde-fous (pas de valeur manquante, colonnes numériques, `k_neighbors` ajusté, lignes synthétiques réparées pour les one-hot) ; nouvelle dépendance `imbalanced-learn`.
+- **1.4** : barre latérale, logo et nom **DataPrep**, favicon.
+- **1.3** : thème sombre, annuler / rétablir, impression en PDF.
+- **1.2** : corrections des identifiants et du rapport Excel, filtres et graphiques améliorés.
+- **1.1** : détection de la fuite de cible et des colonnes redondantes.
+- **1.0** : version initiale.
